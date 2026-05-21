@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Navbar Design</title>
+
+<!-- GOOGLE FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+<!-- FONT AWESOME -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+<link rel="stylesheet" href="index.css">
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+/* ================= PRODUCT SECTION ================= */
+
+.product-section{
+
+    width:100%;
+    padding:40px 0;
+    overflow:hidden;
+}
+
+.product-scroll{
+
+    display:grid;
+
+    grid-template-columns: repeat(5, 1fr);
+    
+    gap:35px;
+
+    overflow-x:auto;
+    scroll-behavior:smooth;
+
+    padding:20px 75px;
+
+    cursor: grab;
+}
+
+.product-scroll::-webkit-scrollbar{
+    display:none;
+}
+
+.product-scroll.active{
+    cursor: grabbing;
+}
+
+</style>
+</head>
+
+<body>
+<div class="container">
+    <!-- ================= HEADER ================= -->
+
+<header class="header">
+
+    <!-- TOP NAVBAR -->
+    <div class="top-navbar">
+
+        <!-- LOGO -->
+        <div class="logo">
+            <img src="images/logo.png" alt="Logo">
+        </div>
+
+        <!-- SEARCH BAR -->
+        <div class="search-wrapper">
+
+            <input type="text" placeholder="Search product category">
+
+            <div class="search-icon">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+
+        </div>
+
+        <!-- USER SECTION -->
+
+        <div class="user-section" id="userSection">
+            <a href="#" class="register-btn" id="openSignup"> 
+                Register
+            </a>
+        </div>
+
+    </div>  
+
+    <!-- MENU -->
+    <nav class="menu">
+
+        <a href="index.html">Home</a>
+
+        <a href="shopping.html">Shopping</a>
+
+        <a href="categories.html">Categories</a>
+
+        <a href="blog.html">Blogs</a>
+
+        <a href="contact.html">Contact us</a>
+
+        <a href="about.html">About us</a>
+
+    </nav>
+
+</header>
+
+<!-- ================= SIGNUP POPUP ================= -->
+
+<div class="popup" id="signupPopup">
+
+    <div class="popup-container">
+
+        <!-- IMAGE -->
+
+        <div class="popup-image">
+
+            <img src="images/signup.jpg" alt="">
+
+        </div>
+
+        <!-- FORM -->
+
+        <div class="popup-form">
+
+            <span class="close-popup"
+            id="closeSignup">
+
+                &times;
+
+            </span>
+
+            <h2>Sign Up</h2>
+
+            <!-- FULL NAME -->
+
+            <div class="input-box">
+
+                <label>Full Name</label>
+
+                <input type="text"
+                id="signupName">
+
+            </div>
+
+            <!-- EMAIL -->
+
+            <div class="input-box">
+
+                <label>Email</label>
+
+                <input type="email"
+                id="signupEmail">
+
+            </div>
+
+            <!-- PASSWORD -->
+
+            <div class="input-box">
+
+                <label>Password</label>
+
+                <input type="password"
+                id="signupPassword">
+
+            </div>
+
+            <!-- BUTTON -->
+
+            <button class="main-btn"
+            id="signupBtn">
+
+                Sign Up
+
+            </button>
+
+            <!-- LOGIN -->
+
+            <div class="bottom-text">
+
+                Already have an account ?
+
+                <a href="#"
+                id="openLogin">
+
+                    Log in
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= LOGIN POPUP ================= -->
+
+<div class="popup" id="loginPopup">
+
+    <div class="popup-container">
+
+        <!-- FORM -->
+
+        <div class="popup-form">
+
+            <span class="close-popup"
+            id="closeLogin">
+
+                &times;
+
+            </span>
+
+            <h2>Login</h2>
+
+            <!-- EMAIL -->
+
+            <div class="input-box">
+
+                <label>Email</label>
+
+                <input type="email"
+                id="loginEmail">
+
+            </div>
+
+            <!-- PASSWORD -->
+
+            <div class="input-box">
+
+                <label>Password</label>
+
+                <input type="password"
+                id="loginPassword">
+
+            </div>
+
+            <!-- BUTTON -->
+
+            <button class="main-btn"
+            id="loginBtn">
+
+                Login
+
+            </button>
+
+            <!-- CREATE ACCOUNT -->
+
+            <div class="bottom-text">
+
+                Don’t have an account ?
+
+                <a href="#"
+                id="backSignup">
+
+                    Create New Account
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- IMAGE -->
+
+        <div class="popup-image">
+
+            <img src="images/login.jpg" alt="">
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= PRODUCT CARD SECTION ================= -->
+
+<section class="product-section">
+
+    <div class="product-scroll">
+
+        <!-- CARD 1 -->
+        <div class="product-card">
+
+        <div class="discount-badge">20% OFF</div>
+
+        <div class="wishlist">
+            <i class="fa-regular fa-heart"></i>
+        </div>
+        
+        <div class="product-image">
+            <img src="images/banana.jpg" alt="Banana">
+        </div>
+
+        <div class="product-top">
+            <h4 class="product-category">Fruits</h4>
+
+            <div class="rating">
+                ⭐ 4.5
+            </div>
+        </div>
+
+            <h3 class="product-name">Banana</h3>
+
+            <p class="product-weight">500g</p>
+
+        <div class="product-bottom">
+
+            <span class="product-price">$14</span>
+
+            <button class="add-btn">
+                Add <i class="fa-solid fa-cart-shopping"></i>
+            </button>
+
+        </div>
+
+    </div>
+
+        <!-- CARD 2 -->
+        <div class="product-card">
+
+            <div class="discount-badge">20% OFF</div>
+
+          <div class="wishlist">
+                <i class="fa-regular fa-heart"></i>
+            </div>
+
+            <div class="product-image">
+                <img src="images/chocolate.jpg" alt="Chocolate">
+            </div>
+
+            <div class="product-top">
+
+                <h4 class="product-category">Snacks & Sweets</h4>
+
+                <div class="rating">
+                    ⭐ 4.5
+                </div>
+            </div>  
+
+                <h3 class="product-name">Box of Chocolate</h3>
+
+                <p class="product-weight">750g</p>
+
+                <div class="product-bottom">
+
+                    <span class="product-price">$234</span>
+
+                    <button class="add-btn">
+                        Add <i class="fa-solid fa-cart-shopping"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- CARD 3 -->
+        <div class="product-card">
+
+            <div class="discount-badge">20% OFF</div>
+
+           <div class="wishlist">
+                <i class="fa-regular fa-heart"></i>
+            </div>
+
+            <div class="product-image">
+                <img src="images/onion.jpg" alt="Onion">
+            </div>
+
+            <div class="product-top">
+                
+                    <h4 class="product-category">Vegetables</h4>
+
+                    <div class="rating">
+                        ⭐ 4.5
+                    </div>
+                </div>
+
+                <h3 class="product-name">Red Onion</h3>
+
+                <p class="product-weight">750g</p>
+
+                <div class="product-bottom">
+
+                    <span class="product-price">$114</span>
+
+                   <button class="add-btn">
+                        Add <i class="fa-solid fa-cart-shopping"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+        <!-- CARD 4 -->
+        <div class="product-card">
+
+            <div class="discount-badge">20% OFF</div>
+            
+            <div class="wishlist">
+                <i class="fa-regular fa-heart"></i>
+            </div>
+
+            <div class="product-image">
+                <img src="images/apple.jpg" alt="Apple">
+            </div>
+
+            <div class="product-top">
+                <h4 class="product-category">Fruits</h4>
+
+                    <div class="rating">
+                        ⭐ 4.5
+                    </div>
+                </div>
+
+                <h3 class="product-name">Fresh Green Apple</h3>
+
+                <p class="product-weight">250g</p>
+
+                <div class="product-bottom">
+
+                    <span class="product-price">$320</span>
+
+                    <button class="add-btn">
+                        Add <i class="fa-solid fa-cart-shopping"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+        
+
+        <!-- CARD 5 -->
+        <div class="product-card">
+
+            <div class="discount-badge">20% OFF</div>
+
+            <div class="wishlist">
+                <i class="fa-regular fa-heart"></i>
+            </div>
+
+            <div class="product-image">
+                <img src="images/tomato.jpg" alt="Tomato">
+            </div>
+
+            <div class="product-top">
+                    <h4 class="product-category">Vegetables</h4>
+
+                    <div class="rating">
+                        ⭐ 4.5
+                    </div>
+                </div>
+
+                <h3 class="product-name">Fresh Tomato</h3>
+
+                <p class="product-weight">1Kg</p>
+
+                <div class="product-bottom">
+
+                    <span class="product-price">$14</span>
+
+                    <button class="add-btn">
+                        Add <i class="fa-solid fa-cart-shopping"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+    <!-- CARD 6 -->
+        <div class="product-card">
+
+            <div class="discount-badge">20% OFF</div>
+
+            <div class="wishlist">
+                <i class="fa-regular fa-heart"></i>
+            </div>
+
+            <div class="product-image">
+                <img src="images/oil.png" alt="Olive Oil">
+            </div>
+
+            <div class="product-top">
+                    <h4 class="product-category">Grocery</h4>
+
+                    <div class="rating">
+                        ⭐ 4.5
+                    </div>
+                </div>
+
+                <h3 class="product-name">Olive Oil</h3>
+
+                <p class="product-weight">500l</p>
+
+                <div class="product-bottom">
+
+                    <span class="product-price">$450</span>
+
+                    <button class="add-btn">
+                        Add <i class="fa-solid fa-cart-shopping"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+      
+    
+    <!-- CARD 7 -->
+        <div class="product-card">
+
+            <div class="discount-badge">20% OFF</div>
+
+            <div class="wishlist">
+                <i class="fa-regular fa-heart"></i>
+            </div>
+
+            <div class="product-image">
+                <img src="images/ragi.png" alt="Banana">
+            </div>
+
+            <div class="product-top">
+                    <h4 class="product-category"> Grocery</h4>
+
+                    <div class="rating">
+                        ⭐ 4.5
+                    </div>
+                </div>
+
+                <h3 class="product-name">Ragi Flour</h3>
+
+                <p class="product-weight">750g</p>
+
+                <div class="product-bottom">
+
+                    <span class="product-price">$234</span>
+
+                    <button class="add-btn">
+                        Add <i class="fa-solid fa-cart-shopping"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+         
+
+    <!-- CARD 8 -->
+        <div class="product-card">
+
+            <div class="discount-badge">20% OFF</div>
+
+            <div class="wishlist">
+                <i class="fa-regular fa-heart"></i>
+            </div>
+
+            <div class="product-image">
+                <img src="images/goldwinner.png" alt="Gold Winner">
+            </div>
+
+            <div class="product-top">
+                    <h4 class="product-category"> Grocery</span>
+
+                    <div class="rating">
+                        ⭐ 4.5
+                    </div>
+                </div>
+
+                <h3 class="product-name">Gold Winner</h3>
+
+                <p class="product-weight">750g</p>
+
+                <div class="product-bottom">
+
+                    <span class="product-price">$114</span>
+
+                    <button class="add-btn">
+                        Add <i class="fa-solid fa-cart-shopping"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+         
+
+    <!-- CARD 9 -->
+        <div class="product-card">
+
+            <div class="discount-badge">20% OFF</div>
+
+            <div class="wishlist">
+                <i class="fa-regular fa-heart"></i>
+            </div>
+
+            <div class="product-image">
+                <img src="images/gramflour.jpg" alt="Gram flour">
+            </div>
+
+            <div class="product-top">
+                    <h4 class="product-category"> Grocery</span>
+
+                    <div class="rating">
+                        ⭐ 4.5
+                    </div>
+                </div>
+
+                <h3 class="product-name">Gram Flour</h3>
+
+                <p class="product-weight">250g</p>
+
+                <div class="product-bottom">
+
+                    <span class="product-price">$32</span>
+
+                    <button class="add-btn">
+                        Add <i class="fa-solid fa-cart-shopping"></i>
+                    </button>
+
+                </div>
+
+            </div>
+     
+    <!-- CARD 10 -->
+        <div class="product-card">
+
+            <div class="discount-badge">20% OFF</div>
+
+            <div class="wishlist">
+                <i class="fa-regular fa-heart"></i>
+            </div>
+
+            <div class="product-image">
+                <img src="images/groundnut.jpg" alt="Groundnut Oil">
+            </div>
+
+            <div class="product-top">
+                    <h4 class="product-category"> Grocery</h4>
+
+                    <div class="rating">
+                        ⭐ 4.5
+                    </div>
+                </div>
+
+                <h3 class="product-name">Groundnut Oil</h3>
+
+                <p class="product-weight">5l</p>
+
+                <div class="product-bottom">
+
+                    <span class="product-price">$214</span>
+
+                    <button class="add-btn">
+                        Add <i class="fa-solid fa-cart-shopping"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+        
+    
+    <!-- CARD 11 -->
+        <div class="product-card">
+
+            <div class="discount-badge">20% OFF</div>
+            
+            <div class="wishlist">
+                <i class="fa-regular fa-heart"></i>
+            </div>
+
+            <div class="product-image">
+                <img src="images/puttupodi.png" alt="Rice Flour">
+            </div>
+
+            <div class="product-top">
+                    <h4 class="product-category"> Grocery</h4>
+
+                    <div class="rating">
+                        ⭐ 4.5
+                    </div>
+                </div>
+
+                <h3 class="product-name">Rice Flour</h3>
+
+                <p class="product-weight">500g</p>
+
+                <div class="product-bottom">
+
+                    <span class="product-price">$332</span>
+
+                    <button class="add-btn">
+                        Add <i class="fa-solid fa-cart-shopping"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+        
+    
+    <!-- CARD 12 -->
+        <div class="product-card">
+
+            <div class="discount-badge">20% OFF</div>
+
+            <div class="wishlist">
+                <i class="fa-regular fa-heart"></i>
+            </div>
+
+            <div class="product-image">
+                <img src="images/pomegranate.jpg" alt="Pomegranate">
+            </div>
+
+            <div class="product-top">
+                    <h4 class="product-category"> Fruits</h4>
+
+                    <div class="rating">
+                        ⭐ 4.5
+                        </div>
+                    </div>
+
+                <h3 class="product-name">Pomegranate</h3>
+
+                <p class="product-weight">1lg</p>
+
+                <div class="product-bottom">
+
+                    <span class="product-price">$144</span>
+
+                    <button class="add-btn">
+                        Add <i class="fa-solid fa-cart-shopping"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+        
+    
+    <!-- CARD 13 -->
+        <div class="product-card">
+
+            <div class="discount-badge">20% OFF</div>
+
+            <div class="wishlist">
+                <i class="fa-regular fa-heart"></i>
+            </div>
+
+            <div class="product-image">
+                <img src="images/dragonfriut.jpg" alt="Dragon Friut">
+            </div>
+
+            <div class="product-top">
+                    <h4 class="product-category"> Fruits</h4>
+
+                    <div class="rating">
+                        ⭐ 4.5
+                    </div>
+                </div>
+
+                <h3 class="product-name">Dragon Friut</h3>
+
+                <p class="product-weight">730g</p>
+
+                <div class="product-bottom">
+
+                    <span class="product-price">$536</span>
+
+                    <button class="add-btn">
+                        Add <i class="fa-solid fa-cart-shopping"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+        
+    
+    <!-- CARD 14 -->
+        <div class="product-card">
+
+            <div class="discount-badge">20% OFF</div>
+
+            <div class="wishlist">
+                <i class="fa-regular fa-heart"></i>
+            </div>             
+
+            <div class="product-image">
+                <img src="images/cashew.png" alt="Cashew">
+            </div>
+
+            <div class="product-top">
+                    <h4 class="product-category"> Grocery</h4>
+
+                    <div class="rating">
+                        ⭐ 4.5
+                    </div>
+                </div>
+
+                <h3 class="product-name">Cashews</h3>
+
+                <p class="product-weight">250g</p>
+
+                <div class="product-bottom">
+
+                    <span class="product-price">$144</span>
+
+                    <button class="add-btn">
+                        Add <i class="fa-solid fa-cart-shopping"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+        
+    
+    <!-- CARD 15 -->
+        <div class="product-card">
+
+            <div class="discount-badge">20% OFF</div>
+
+            <div class="wishlist">
+                <i class="fa-regular fa-heart"></i>
+            </div>
+
+            <div class="product-image">
+                <img src="images/redonion.jpg" alt="Onion">
+            </div>
+
+            <div class="product-top">
+                    <h4 class="product-category"> Vegetables</h4>
+
+                    <div class="rating">
+                        ⭐ 4.5
+                    </div>
+                </div>
+
+                <h3 class="product-name">Red Onion</h3>
+
+                <p class="product-weight">3kg</p>
+
+                <div class="product-bottom">
+
+                    <span class="product-price">$144</span>
+
+                    <button class="add-btn">
+                        Add <i class="fa-solid fa-cart-shopping"></i>
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+
+</section>
+
+
+<!-- ================= FOOTER SECTION ================= -->
+
+<footer class="footer-section">
+
+    <div class="footer-container">
+
+<div class="footer-brand">
+
+    <!-- SIDE IMAGE -->
+    <img src="images/login.jpg" alt=""
+    class="footer-side-image">
+
+    <!-- LOGO -->
+    <img src="images/logo.png" alt=""
+    class="footer-logo">
+
+    <!-- FOLLOW -->
+    <p class="follow-text">
+        Follow Us On :
+    </p>
+
+    <!-- SOCIAL -->
+    <div class="social-icons">
+
+        <a href="#">
+            <i class="fa-brands fa-facebook-f"></i>
+        </a>
+
+        <a href="#">
+            <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <a href="#">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+
+    </div>
+
+</div>
+        <!-- COMPANY -->
+
+        <div class="footer-links">
+
+            <h3>Company</h3>
+
+            <a href="#">About us</a>
+
+            <a href="blog.html">Blog</a>
+
+            <a href="#">Contact us</a>
+
+            <a href="#">Career</a>
+
+        </div>
+
+        <!-- CUSTOMER SERVICE -->
+
+        <div class="footer-links">
+
+            <h3>Customer Service</h3>
+
+            <a href="#">My Account</a>
+
+            <a href="#">Track your order</a>
+
+            <a href="#">Return</a>
+
+            <a href="#">FAQ</a>
+
+        </div>
+
+        <!-- INFORMATION -->
+
+        <div class="footer-links">
+
+            <h3>Our Information</h3>
+
+            <a href="#">Privacy</a>
+
+            <a href="#">Terms & Conditions</a>
+
+            <a href="#">Return Policy</a>
+
+        </div>
+
+        <!-- CONTACT -->
+
+        <div class="footer-links">
+
+            <h3>Contact Info</h3>
+
+            <p>123-456-789</p>
+
+            <p>example@gmail.com</p>
+
+            <p>72, North Street</p>
+
+            <p>Mumbai-001</p>
+
+        </div>
+
+    </div>
+
+    <!-- BOTTOM -->
+
+    <div class="footer-bottom">
+
+        <p>© 2025 My Market. All rights reserved.</p>
+
+        <div class="footer-policy">
+
+            <a href="#">Terms & Conditions</a>
+
+            <span>|</span>
+
+            <a href="#">Privacy Policy</a>
+
+        </div>
+
+    </div>
+
+</footer>
+</div>
+<script src="script.js"></script>
+<script>
+    /* ================= PRODUCT SECTION SCROLL ================= */
+const productScroll =
+document.querySelector(".product-scroll");
+
+let isDown = false;
+
+let startX;
+
+let scrollLeft;
+
+productScroll.addEventListener("mousedown", (e) => {
+
+    isDown = true;
+
+    productScroll.classList.add("active");
+
+    startX =
+    e.pageX - productScroll.offsetLeft;
+
+    scrollLeft =
+    productScroll.scrollLeft;
+});
+
+productScroll.addEventListener("mouseleave", () => {
+
+    isDown = false;
+
+    productScroll.classList.remove("active");
+});
+
+productScroll.addEventListener("mouseup", () => {
+
+    isDown = false;
+
+    productScroll.classList.remove("active");
+});
+
+productScroll.addEventListener("mousemove", (e) => {
+
+    if(!isDown) return;
+
+    e.preventDefault();
+
+    const x =
+    e.pageX - productScroll.offsetLeft;
+
+    const walk =
+    (x - startX) * 2;
+
+    productScroll.scrollLeft =
+    scrollLeft - walk;
+});
+</script>
+</body>
+</html>

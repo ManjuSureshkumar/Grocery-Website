@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+<title>Grocery Blog Page</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&family=Inclusive+Sans&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+<link rel="stylesheet" href="index.css">
+<link rel="stylesheet" href="tracking.css">
+ 
+</head>
+<body>
+<div class="container">
+<!-- ================= HEADER ================= -->
+    <header class="header">
+    <!-- TOP NAVBAR -->
+        <div class="top-navbar">
+            <!-- LOGO -->
+            <div class="logo">
+                <img src="images/logo.png" alt="Logo">
+            </div>
+            <!-- SEARCH BAR -->
+            <div class="search-wrapper">
+                <input type="text" placeholder="Search product category">
+                <div class="search-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+            <!-- USER SECTION -->
+            <div class="user-section" id="userSection">
+                <a href="#" class="register-btn" id="openSignup"> 
+                    Register
+                </a>
+            </div>
+        </div>  
+        <!-- MENU -->
+        <nav class="menu">
+            <a href="index.html">Home</a>
+            <a href="shopping.html">Shopping</a>
+            <a href="categories.html">Categories</a>
+            <a href="blog.html">Blogs</a>
+            <a href="contact.html">Contact us</a>
+            <a href="about.html">About us</a>
+        </nav>
+    </header>
+    <!-- ================= SIGNUP POPUP ================= -->
+    <div class="popup" id="signupPopup">
+        <div class="popup-container">
+            <!-- IMAGE -->
+            <div class="popup-image">
+                <img src="images/signup.jpg" alt="">
+            </div>
+            <!-- FORM -->
+            <div class="popup-form">
+                <span class="close-popup" id="closeSignup">
+                    &times;
+                </span>
+                <h2>Sign Up</h2>
+                <!-- FULL NAME -->
+                <div class="input-box">
+                    <label>Full Name</label>
+                    <input type="text" id="signupName">
+                </div>
+                <!-- EMAIL -->
+                <div class="input-box">
+                    <label>Email</label>
+                    <input type="email" id="signupEmail">
+                </div>
+                <!-- PASSWORD -->
+                <div class="input-box">
+                    <label>Password</label>
+                    <input type="password" id="signupPassword">
+                </div>
+                <!-- BUTTON -->
+                <button class="main-btn" id="signupBtn">
+                    Sign Up
+                </button>
+                <!-- LOGIN -->
+                <div class="bottom-text">
+                    Already have an account ?
+                    <a href="#"id="openLogin">
+                        Log in
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= LOGIN POPUP ================= -->
+    <div class="popup" id="loginPopup">
+        <div class="popup-container">
+            <!-- FORM -->
+            <div class="popup-form">
+                <span class="close-popup" id="closeLogin">
+                    &times;
+                </span>
+                <h2>Login</h2>
+                <!-- EMAIL -->
+                <div class="input-box">
+                    <label>Email</label>
+                    <input type="email" id="loginEmail">
+                </div>
+                <!-- PASSWORD -->
+                <div class="input-box">
+                    <label>Password</label>
+                    <input type="password" id="loginPassword">
+                </div>
+                <!-- BUTTON -->
+                <button class="main-btn" id="loginBtn">
+                    Login
+                </button>
+                <!-- CREATE ACCOUNT -->
+                <div class="bottom-text">
+                    Don’t have an account ?
+                    <a href="#" id="backSignup">
+                        Create New Account
+                    </a>
+                </div>
+            </div>
+            <!-- IMAGE -->
+            <div class="popup-image">
+                <img src="images/login.jpg" alt="">
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= TRACK ORDER SECTION ================= -->
+
+<section class="track-order-section">
+
+    <!-- TITLE -->
+
+    <h1 class="track-title">
+        Track Your Order
+    </h1>
+
+    <!-- ORDER DETAILS -->
+
+    <div class="track-top">
+        <div class="track-status">
+            <h3>
+                Order Status
+            </h3>
+
+            <p id="liveOrderStatus">
+                Order Placed
+            </p>
+        </div>
+
+        <div class="track-status">
+            <h3>
+                Order Id
+            </h3>
+
+            <p id="liveOrderId">
+                #ORD123456
+            </p>
+        </div>
+
+    </div>
+
+    <!-- TRACK BOX -->
+
+    <div class="track-box">
+        <!-- LINE -->
+        <div class="track-line"></div>
+        <!-- ACTIVE LINE -->
+
+        <div class="track-active-line"
+        id="activeTrackLine"></div>
+
+        <!-- STEPS -->
+
+        <div class="track-steps">
+            <!-- STEP 1 -->
+            <div class="track-step active" id="step1">
+                <div class="track-circle">
+                    <i class="fa-solid fa-check"></i>
+                </div>
+                <h4>Order Placed</h4>
+
+                <p id="date1"></p>
+            </div>
+
+            <!-- STEP 2 -->
+
+            <div class="track-step" id="step2">
+                <div class="track-circle">
+                    <i class="fa-solid fa-check"></i>
+                </div>
+                <h4>Accepted</h4>
+
+                <p id="date2"></p>
+
+            </div>
+
+            <!-- STEP 3 -->
+
+            <div class="track-step" id="step3">
+                <div class="track-circle">
+                    <i class="fa-solid fa-check"></i>
+                </div>
+                <h4>In Progress</h4>
+
+                <p id="date3"></p>
+
+            </div>
+
+            <!-- STEP 4 -->
+
+            <div class="track-step" id="step4">
+                <div class="track-circle">
+                    <i class="fa-solid fa-check"></i>
+                </div>
+                <h4>On The Way</h4>
+
+                <p id="date4"></p>
+
+            </div>
+
+            <!-- STEP 5 -->
+
+            <div class="track-step" id="step5">
+                <div class="track-circle">
+                    <i class="fa-solid fa-check"></i>
+                </div>
+                <h4>Delivered</h4>
+
+                <p id="date5"></p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= ORDER ITEMS ================= -->
+
+<div class="tracking-cart-container" id="trackingCartContainer">
+
+</div>
+
+
+
+
+
+
+<!-- ================= FOOTER SECTION ================= -->
+
+    <footer class="footer-section">
+        <div class="footer-container">
+    <div class="footer-brand">
+        <!-- SIDE IMAGE -->
+        <img src="images/login.jpg" alt="" class="footer-side-image">
+        <!-- LOGO -->
+        <img src="images/logo.png" alt=""  class="footer-logo">
+        <!-- FOLLOW -->
+        <p class="follow-text">
+            Follow Us On :
+        </p>
+
+        <!-- SOCIAL -->
+        <div class="social-icons">
+
+            <a href="#">
+                <i class="fa-brands fa-facebook-f"></i>
+            </a>
+
+            <a href="#">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="#">
+                <i class="fa-brands fa-whatsapp"></i>
+            </a>
+
+        </div>
+    </div>
+    <!-- COMPANY -->
+    <div class="footer-links">
+
+        <h3>Company</h3>
+        <a href="about.html">About us</a>
+
+        <a href="blog.html">Blog</a>
+
+        <a href="contact.html">Contact us</a>
+
+        <a href="#">Career</a>
+
+    </div>
+
+    <!-- CUSTOMER SERVICE -->
+
+    <div class="footer-links">
+
+        <h3>Customer Service</h3>
+
+        <a href="#">My Account</a>
+
+        <a href="#">Track your order</a>
+
+        <a href="#">Return</a>
+
+        <a href="#">FAQ</a>
+
+    </div>
+
+    <!-- INFORMATION -->
+
+    <div class="footer-links">
+
+        <h3>Our Information</h3>
+
+        <a href="#">Privacy</a>
+
+        <a href="#">Terms & Conditions</a>
+
+        <a href="#">Return Policy</a>
+
+    </div>
+
+    <!-- CONTACT -->
+
+    <div class="footer-links">
+
+        <h3>Contact Info</h3>
+
+        <p>123-456-789</p>
+
+        <p>example@gmail.com</p>
+
+        <p>72, North Street</p>
+
+        <p>Mumbai-001</p>
+
+    </div>
+
+</div>
+
+<!-- BOTTOM -->
+
+    <div class="footer-bottom">
+
+        <p>© 2025 My Market. All rights reserved.</p>
+
+        <div class="footer-policy">
+
+            <a href="#">Terms & Conditions</a>
+
+            <span>|</span>
+
+                <a href="#">Privacy Policy</a>
+
+            </div>
+
+        </div>
+
+</footer>
+</div>
+<script src="script.js"></script>
+<script>
+
+/* ================= TRACKING FUNCTION ================= */
+
+window.addEventListener("DOMContentLoaded", ()=>{
+
+    /* ================= INVOICE DATA ================= */
+
+    const invoiceData =
+    JSON.parse(
+        localStorage.getItem("invoiceData")
+    );
+
+    /* ================= ORDER ID ================= */
+
+    if(invoiceData){
+
+        document.getElementById(
+        "liveOrderId"
+        ).innerText =
+        invoiceData.orderId;
+
+    }
+
+    /* ================= CURRENT DATE & TIME ================= */
+
+    function getCurrentDate(){
+
+        return new Date().toLocaleDateString(
+        "en-GB",
+
+        {
+            day:"2-digit",
+            month:"long",
+            year:"numeric"
+        });
+
+    }
+
+    function getCurrentTime(){
+
+        return new Date().toLocaleTimeString(
+        "en-US",
+
+        {
+            hour:"numeric",
+            minute:"2-digit"
+        });
+
+    }
+
+    /* ================= STEP DATA ================= */
+
+    const stepDates = [
+
+        {
+            id : "date1",
+            date : getCurrentDate(),
+            time : getCurrentTime()
+        },
+
+        {
+            id : "date2",
+            date : "",
+            time : ""
+        },
+
+        {
+            id : "date3",
+            date : "",
+            time : ""
+        },
+
+        {
+            id : "date4",
+            date : "",
+            time : ""
+        },
+
+        {
+            id : "date5",
+            date : "",
+            time : ""
+        }
+
+    ];
+
+    /* ================= SHOW FIRST STEP ================= */
+
+    document.getElementById("date1")
+    .innerHTML = `
+
+        ${stepDates[0].date}
+
+        <span>
+            ${stepDates[0].time}
+        </span>
+
+    `;
+
+    /* ================= STATUS ================= */
+
+    const statuses = [
+
+        "Order Placed",
+
+        "Accepted",
+
+        "In Progress",
+
+        "On The Way",
+
+        "Delivered"
+
+    ];
+
+    /* ================= LINE WIDTH ================= */
+
+    const lineWidths = [
+
+        "0%",
+
+        "22%",
+
+        "45%",
+
+        "68%",
+
+        "84%"
+
+    ];
+
+    /* ================= STEP ================= */
+
+    let currentStep = 1;
+
+    /* ================= REAL TIME UPDATE ================= */
+
+    const trackingInterval =
+    setInterval(()=>{
+
+        if(currentStep < 5){
+
+            currentStep++;
+
+            /* ACTIVE STEP */
+
+            document.getElementById(
+            `step${currentStep}`
+            ).classList.add("active");
+
+            /* STATUS */
+
+            document.getElementById(
+            "liveOrderStatus"
+            ).innerText =
+            statuses[currentStep - 1];
+
+            /* DATE & TIME */
+
+            document.getElementById(
+            `date${currentStep}`
+            ).innerHTML = `
+
+                ${getCurrentDate()}
+
+                <span>
+                    ${getCurrentTime()}
+                </span>
+
+            `;
+
+            /* LINE */
+
+            document.getElementById(
+            "activeTrackLine"
+            ).style.width =
+            lineWidths[currentStep - 1];
+
+        }
+
+        else{
+
+            clearInterval(
+            trackingInterval
+            );
+
+        }
+
+    },3000);
+
+});
+
+/* ================= LOAD TRACKING CART ================= */
+
+function loadTrackingCart(){
+
+    const cart =
+    JSON.parse(
+        localStorage.getItem("cart")
+    ) || [];
+
+    const container =
+    document.getElementById(
+    "trackingCartContainer"
+    );
+
+    if(cart.length === 0){
+
+        container.innerHTML = `
+
+        <h2 style="
+        text-align:center;
+        margin-top:40px;">
+
+            No Ordered Items
+
+        </h2>
+
+        `;
+
+        return;
+    }
+
+    /* CURRENT DATE */
+
+    const today =
+    new Date().toLocaleDateString(
+    "en-GB",
+
+    {
+        day:"2-digit",
+        month:"long",
+        year:"numeric"
+    });
+
+    /* CREATE ITEMS */
+
+    container.innerHTML = "";
+
+    cart.forEach((item)=>{
+
+        container.innerHTML += `
+
+        <div class="tracking-cart-card">
+
+            <!-- IMAGE -->
+
+            <img src="${item.image}" alt="">
+
+            <!-- NAME -->
+
+            <div class="tracking-cart-name">
+
+                ${item.name}
+
+            </div>
+
+            <!-- DATE -->
+
+            <div class="tracking-cart-date">
+
+                ${today}
+
+            </div>
+
+            <!-- PRICE -->
+
+            <div class="tracking-cart-price">
+
+                ${item.price}
+
+            </div>
+
+        </div>
+
+        `;
+
+    });
+
+}
+
+/* ================= START ================= */
+
+window.addEventListener(
+"DOMContentLoaded",
+
+loadTrackingCart
+
+);
+
+ 
+
+</script>
+</body>
+</html>

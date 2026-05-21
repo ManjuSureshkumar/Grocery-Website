@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Navbar Design</title>
+
+<!-- GOOGLE FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+<!-- FONT AWESOME -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+<link rel="stylesheet" href="index.css">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="container">
+    <!-- ================= HEADER ================= -->
+
+<header class="header">
+
+    <!-- TOP NAVBAR -->
+    <div class="top-navbar">
+
+        <!-- LOGO -->
+        <div class="logo">
+            <img src="images/logo.png" alt="Logo">
+        </div>
+
+        <!-- SEARCH BAR -->
+        <div class="search-wrapper">
+
+            <input type="text" placeholder="Search product category">
+
+            <div class="search-icon">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+
+        </div>
+
+        <!-- USER SECTION -->
+
+        <div class="user-section" id="userSection">
+            <a href="#" class="register-btn" id="openSignup"> 
+                Register
+            </a>
+        </div>
+
+    </div>  
+
+    <!-- MENU -->
+    <nav class="menu">
+
+        <a href="index.html">Home</a>
+
+        <a href="shopping.html">Shopping</a>
+
+        <a href="categories.html">Categories</a>
+
+        <a href="blog.html">Blogs</a>
+
+        <a href="contact.html">Contact us</a>
+
+        <a href="about.html">About us</a>
+
+    </nav>
+
+</header>
+
+<!-- ================= SIGNUP POPUP ================= -->
+
+<div class="popup" id="signupPopup">
+
+    <div class="popup-container">
+
+        <!-- IMAGE -->
+
+        <div class="popup-image">
+
+            <img src="images/signup.jpg" alt="">
+
+        </div>
+
+        <!-- FORM -->
+
+        <div class="popup-form">
+
+            <span class="close-popup"
+            id="closeSignup">
+
+                &times;
+
+            </span>
+
+            <h2>Sign Up</h2>
+
+            <!-- FULL NAME -->
+
+            <div class="input-box">
+
+                <label>Full Name</label>
+
+                <input type="text"
+                id="signupName">
+
+            </div>
+
+            <!-- EMAIL -->
+
+            <div class="input-box">
+
+                <label>Email</label>
+
+                <input type="email"
+                id="signupEmail">
+
+            </div>
+
+            <!-- PASSWORD -->
+
+            <div class="input-box">
+
+                <label>Password</label>
+
+                <input type="password"
+                id="signupPassword">
+
+            </div>
+
+            <!-- BUTTON -->
+
+            <button class="main-btn"
+            id="signupBtn">
+
+                Sign Up
+
+            </button>
+
+            <!-- LOGIN -->
+
+            <div class="bottom-text">
+
+                Already have an account ?
+
+                <a href="#"
+                id="openLogin">
+
+                    Log in
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= LOGIN POPUP ================= -->
+
+<div class="popup" id="loginPopup">
+
+    <div class="popup-container">
+
+        <!-- FORM -->
+
+        <div class="popup-form">
+
+            <span class="close-popup"
+            id="closeLogin">
+
+                &times;
+
+            </span>
+
+            <h2>Login</h2>
+
+            <!-- EMAIL -->
+
+            <div class="input-box">
+
+                <label>Email</label>
+
+                <input type="email"
+                id="loginEmail">
+
+            </div>
+
+            <!-- PASSWORD -->
+
+            <div class="input-box">
+
+                <label>Password</label>
+
+                <input type="password"
+                id="loginPassword">
+
+            </div>
+
+            <!-- BUTTON -->
+
+            <button class="main-btn"
+            id="loginBtn">
+
+                Login
+
+            </button>
+
+            <!-- CREATE ACCOUNT -->
+
+            <div class="bottom-text">
+
+                Don’t have an account ?
+
+                <a href="#"
+                id="backSignup">
+
+                    Create New Account
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- IMAGE -->
+
+        <div class="popup-image">
+
+            <img src="images/login.jpg" alt="">
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= HERO SECTION ================= -->
+
+<section class="hero-section">
+
+    <div class="hero-banner">
+
+        <!-- HERO CONTENT LEFT -->
+
+        <div class="hero-content">
+
+            <!-- TITLE -->
+
+            <h1>
+                Explore Fresh & Healthy
+            </h1>
+
+            <!-- DESCRIPTION -->
+
+            <p>
+                Your trusted online grocery store for quick,
+                easy, and reliable shopping—freshness
+                delivered within hours.
+            </p>
+
+            <!-- BUTTON AREA -->
+
+            <div class="hero-buttons">
+
+                <!-- SHOP BUTTON -->
+
+                <a href="#" class="shop-btn">
+
+                    Shop now
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+                <!-- ENQUIRY -->
+
+                <a href="#" class="enquiry-btn">
+
+                    Enquiry Furniture
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- CUSTOMER RATING SECTION -->
+<section class="ratings-section">
+
+    <!-- Profile Images -->
+    <div class="profile-stack">
+
+      <img src="images/profile1.jpg" alt="" class="img1">
+      <img src="images/profile2.jpg" alt="" class="img2">
+      <img src="images/profile3.jpg" alt="" class="img3">
+      <img src="images/profile4.jpg" alt="" class="img4">
+      <!-- Plus Icon -->
+      <div class="plus-btn">+</div>
+    </div>
+
+    <!-- Ratings Text -->
+    <div class="ratings-content">
+      <h3>4.9k Ratings+</h3>
+      <p>Trusted by 50k customers</p>
+    </div>
+</section>
+
+<!-- ================= WHY CHOOSE US SECTION ================= -->
+
+<section class="why-choose-section">
+    <h2 class="why-title">Why Choose Us!</h2>
+    <div class="why-cards">
+        <!-- CARD 1 -->
+        <div class="why-card">
+            <div class="why-image">
+                <img src="images/why1.png" alt="Fresh Products">
+            </div>
+            <h3>Fresh Products</h3>
+            <p>
+                We deliver fresh and healthy groceries directly from trusted farms.
+            </p>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="why-card">
+            <div class="why-image">
+                <img src="images/why2.jpg" alt="Fast Delivery">
+            </div>
+            <h3>Fast Delivery</h3>
+            <p>
+                Get your groceries delivered quickly and safely at your doorstep.
+            </p>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="why-card">
+            <div class="why-image">
+                <img src="images/why3.png" alt="Safe Payment">
+            </div>
+            <h3>Secure Payment</h3>
+            <p>
+                Multiple safe payment methods with secure online transactions.
+            </p>
+        </div>
+
+        <!-- CARD 4 -->
+        <div class="why-card">
+            <div class="why-image">
+                <img src="images/why4.png" alt="Best Quality">
+            </div>
+            <h3>Best Quality</h3>
+            <p>
+                Premium quality products carefully selected for every customer.
+            </p>
+        </div>
+
+        <!-- CARD 5 -->
+        <div class="why-card">
+            <div class="why-image">
+                <img src="images/why5.png" alt="Support">
+            </div>
+            <h3>24/7 Support</h3>
+            <p>
+                Friendly customer support available anytime to help you instantly.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- ================= CATEGORIES SECTION ================= -->
+
+<section class="categories-section">
+
+    <h2 class="categories-title">Categories</h2>
+
+    <div class="categories-wrapper">
+
+        <!-- CATEGORY 1 -->
+        <div class="category-card">
+
+            <div class="category-image">
+                <img src="images/category1.jpg" alt="Vegetables">
+            </div>
+
+            <h3>Vegetables</h3>
+
+        </div>
+
+        <!-- CATEGORY 2 -->
+        <div class="category-card">
+
+            <div class="category-image">
+                <img src="images/category2.jpg" alt="Fresh Fruits">
+            </div>
+
+            <h3>Fresh Fruits</h3>
+
+        </div>
+
+        <!-- CATEGORY 3 -->
+        <div class="category-card">
+
+            <div class="category-image">
+                <img src="images/category3.jpg" alt="Milk & Egg">
+            </div>
+
+            <h3>Milk & Egg</h3>
+
+        </div>
+
+        <!-- CATEGORY 4 -->
+        <div class="category-card">
+
+            <div class="category-image">
+                <img src="images/category4.jpg" alt="Dry Fruits">
+            </div>
+
+            <h3>Dry Fruits</h3>
+
+        </div>
+
+        <!-- CATEGORY 5 -->
+        <div class="category-card">
+
+            <div class="category-image">
+                <img src="images/category5.jpg" alt="House Hold">
+            </div>
+
+            <h3>House Hold</h3>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= DEALS SECTION ================= -->
+
+<section class="deals-section">
+
+    <h2 class="deals-title">Deals flat 25% off</h2>
+
+    <div class="deals-wrapper">
+
+        <!-- DEAL CARD 1 -->
+        <div class="deal-card">
+
+            <div class="deal-image">
+                <img src="images/deal1.jpg" alt="Vegetables">
+            </div>
+
+            <h3>Fresh Vegetables have 25% OFF</h3>
+
+            <a href="#" class="deal-btn">Shop Now</a>
+
+        </div>
+
+        <!-- DEAL CARD 2 -->
+        <div class="deal-card">
+
+            <div class="deal-image">
+                <img src="images/deal2.jpg" alt="Fruits">
+            </div>
+
+            <h3>Fresh Fruits have 25% OFF</h3>
+
+            <a href="#" class="deal-btn">Shop Now</a>
+
+        </div>
+
+        <!-- DEAL CARD 3 -->
+        <div class="deal-card">
+
+            <div class="deal-image">
+                <img src="images/deal3.png" alt="Oil Products">
+            </div>
+
+            <h3>Oil Products have 25% OFF</h3>
+
+            <a href="#" class="deal-btn">Shop Now</a>
+
+        </div>
+
+        <!-- DEAL CARD 4 -->
+        <div class="deal-card">
+
+            <div class="deal-image">
+                <img src="images/deal4.jpg" alt="Milk Products">
+            </div>
+
+            <h3>Milk Products have 25% OFF</h3>
+
+            <a href="#" class="deal-btn">Shop Now</a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= FEATURED PRODUCTS SECTION ================= -->
+
+<section class="featured-section">
+
+    <h2 class="featured-title">Featured Products</h2>
+
+    <div class="featured-wrapper">
+
+        <!-- PRODUCT 1 -->
+        <div class="product-card">
+
+            <div class="discount-badge">20% OFF</div>
+            <div class="wishlist">
+                <i class="fa-regular fa-heart"></i>
+            </div>
+            <div class="product-image">
+                <img src="images/prdt1.jpg" alt="Fresh Strawberry">
+            </div>
+
+            <div class="product-top">
+                <h4 class="product-category">Fruits</h4>
+                <div class="rating">        ⭐ 4.5
+                </div>
+            </div>
+
+            <h3 class="product-name">Fresh Strawberry</h3>
+            <p class="product-weight">500g</p>
+            <div class="product-bottom">
+                <span class="product-price">$56</span>
+                <button class="add-btn">
+                       Add <i class="fa-solid fa-cart-shopping"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- PRODUCT 2 -->
+        <div class="product-card">
+
+            <div class="discount-badge">20% OFF</div>
+
+            <div class="wishlist">
+                <i class="fa-regular fa-heart"></i>
+            </div>
+
+            <div class="product-image">
+                <img src="images/prdt2.jpg" alt="Fresh Combo">
+            </div>
+            <div class="product-top">
+
+                <h4 class="product-category">Vegetables</h4>
+
+                <div class="rating">        ⭐ 4.5
+                </div>
+            </div> 
+
+            <h3 class="product-name">Fresh Combo</h3>
+
+            <p class="product-weight">500g</p>
+
+            <div class="product-bottom">
+
+                <span class="product-price">$56</span>
+
+                <button class="add-btn">
+                    Add <i class="fa-solid fa-cart-shopping"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- PRODUCT 3 -->
+        <div class="product-card">
+
+            <div class="discount-badge">20% OFF</div>
+
+            <div class="wishlist">
+                <i class="fa-regular fa-heart"></i>
+            </div>
+
+            <div class="product-image">
+                <img src="images/prdt3.jpg" alt="Fresh Lemon">
+            </div>
+            <div class="product-top">
+
+                <h4 class="product-category">Fruits</h4>
+
+                <div class="rating">        ⭐ 4.5
+                </div>
+            </div>
+            
+            <h3 class="product-name">Fresh Lemon</h3>
+
+            <p class="product-weight">500g</p>
+
+            <div class="product-bottom">
+
+                <span class="product-price">$56</span>
+
+                <button class="add-btn">
+                    Add <i class="fa-solid fa-cart-shopping"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- PRODUCT 4 -->
+        <div class="product-card">
+
+            <div class="discount-badge">20% OFF</div>
+
+            <div class="wishlist">
+                <i class="fa-regular fa-heart"></i>
+            </div>
+
+            <div class="product-image">
+                <img src="images/prdt4.jpg" alt="Fresh Cauliflower">
+            </div>
+            <div class="product-top">
+
+                <h4 class="product-category">Vegetables</h4>
+
+                <div class="rating">        ⭐ 4.5
+                </div>
+            </div>
+            <h3 class="product-name">Fresh Cauliflower</h3>
+
+            <p class="product-weight">500g</p>
+
+            <div class="product-bottom">
+
+                <span class="product-price">$56</span>
+
+                <button class="add-btn">
+                    Add <i class="fa-solid fa-cart-shopping"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- PRODUCT 5 -->
+        <div class="product-card">
+
+            <div class="discount-badge">20% OFF</div>
+
+            <div class="wishlist">
+                <i class="fa-regular fa-heart"></i>
+            </div>
+
+            <div class="product-image">
+                <img src="images/prdt5.jpg" alt="Fresh Milk">
+            </div>
+
+            <div class="product-top">
+
+                <h4 class="product-category">Milks</h4>
+
+                <div class="rating">        ⭐ 4.5
+                </div>
+            </div>
+            <h3 class="product-name">Fresh Natural Milk</h3>
+
+            <p class="product-weight">500L</p>
+
+            <div class="product-bottom">
+
+                <span class="product-price">$56</span>
+
+                <button class="add-btn">
+                    Add <i class="fa-solid fa-cart-shopping"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= FAQ SECTION ================= -->
+
+<section class="faq-section">
+
+    <div class="faq-container">
+
+        <!-- FAQ 1 -->
+        <div class="faq-card active">
+
+            <div class="faq-question">
+
+                <h3>1.) Do you offer free delivery?</h3>
+
+                <span class="faq-icon">
+                    <i class="fa-solid fa-chevron-down"></i>
+                </span>
+
+            </div>
+
+            <div class="faq-answer">
+
+                <p>
+                    Yes, we offer free standard delivery on all orders above ₹5,000. Express
+                     and scheduled delivery options are also available at checkout.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-card">
+
+            <div class="faq-question">
+
+                <h3>2.) How long will it take to receive my order?</h3>
+
+                <span class="faq-icon">
+                    <i class="fa-solid fa-chevron-down"></i>
+                </span>
+
+            </div>
+
+            <div class="faq-answer">
+
+                <p>
+                    Delivery times vary based on your location and the product availability.
+                     Most orders are delivered within 5–10 business days. Custom-made items may take longer.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-card">
+
+            <div class="faq-question">
+
+                <h3>3.) Can I return or exchange grocery after purchase?</h3>
+
+                <span class="faq-icon">
+                    <i class="fa-solid fa-chevron-down"></i>
+                </span>
+
+            </div>
+
+            <div class="faq-answer">
+
+                <p>
+                    Yes, you can return eligible items within 7 days of delivery. 
+                    Items must be unused and in original condition. Please check our Return Policy for details.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-card">
+
+            <div class="faq-question">
+
+                <h3>4.) How can I contact customer support?</h3>
+
+                <span class="faq-icon">
+                    <i class="fa-solid fa-chevron-down"></i>
+                </span>
+
+            </div>
+
+            <div class="faq-answer">
+
+                <p>
+                   You can reach us via live chat,
+                    email at support@furnishop.com, or call our helpline at 1800-123-4567 (Mon–Sat, 10 AM – 6 PM).
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= FOOTER SECTION ================= -->
+
+<footer class="footer-section">
+
+    <div class="footer-container">
+
+<div class="footer-brand">
+
+    <!-- SIDE IMAGE -->
+    <img src="images/login.jpg" alt=""
+    class="footer-side-image">
+
+    <!-- LOGO -->
+    <img src="images/logo.png" alt=""
+    class="footer-logo">
+
+    <!-- FOLLOW -->
+    <p class="follow-text">
+        Follow Us On :
+    </p>
+
+    <!-- SOCIAL -->
+    <div class="social-icons">
+
+        <a href="#">
+            <i class="fa-brands fa-facebook-f"></i>
+        </a>
+
+        <a href="#">
+            <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <a href="#">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+
+    </div>
+
+</div>
+        <!-- COMPANY -->
+
+        <div class="footer-links">
+
+            <h3>Company</h3>
+
+            <a href="#">About us</a>
+
+            <a href="#">Blog</a>
+
+            <a href="#">Contact us</a>
+
+            <a href="#">Career</a>
+
+        </div>
+
+        <!-- CUSTOMER SERVICE -->
+
+        <div class="footer-links">
+
+            <h3>Customer Service</h3>
+
+            <a href="#">My Account</a>
+
+            <a href="#">Track your order</a>
+
+            <a href="#">Return</a>
+
+            <a href="#">FAQ</a>
+
+        </div>
+
+        <!-- INFORMATION -->
+
+        <div class="footer-links">
+
+            <h3>Our Information</h3>
+
+            <a href="#">Privacy</a>
+
+            <a href="#">Terms & Conditions</a>
+
+            <a href="#">Return Policy</a>
+
+        </div>
+
+        <!-- CONTACT -->
+
+        <div class="footer-links">
+
+            <h3>Contact Info</h3>
+
+            <p>123-456-789</p>
+
+            <p>example@gmail.com</p>
+
+            <p>72, North Street</p>
+
+            <p>Mumbai-001</p>
+
+        </div>
+
+    </div>
+
+    <!-- BOTTOM -->
+
+    <div class="footer-bottom">
+
+        <p>© 2025 My Market. All rights reserved.</p>
+
+        <div class="footer-policy">
+
+            <a href="#">Terms & Conditions</a>
+
+            <span>|</span>
+
+            <a href="#">Privacy Policy</a>
+
+        </div>
+
+    </div>
+
+</footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

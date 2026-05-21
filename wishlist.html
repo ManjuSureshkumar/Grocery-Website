@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Navbar Design</title>
+
+<!-- GOOGLE FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+<!-- FONT AWESOME -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+<link rel="stylesheet" href="index.css">
+<link rel="stylesheet" href="style.css">
+<style>
+    /* TITLE */
+
+.wishlist-title{
+    font-size:32px;
+    font-weight:600;
+    margin-bottom:40px;
+    text-align:center;
+}
+
+/* TABLE HEADER */
+
+.wishlist-header{
+    width:100%;
+    max-width: 1250px;
+    margin: 0 auto 20px auto;
+    background:#4CAF50;
+    border:1px solid #000;
+    border-radius:10px;
+    padding:25px 30px;
+    display:grid;
+    grid-template-columns: 2fr 1.5fr 1fr 1.5fr 2fr;
+    align-items:center;
+    margin-bottom: 0;
+}
+
+.wishlist-header h3{
+    font-size:24px;
+    font-weight:700;
+}
+
+/* WISHLIST ITEMS */
+
+#wishlistContainer{
+    display:flex;
+    flex-direction:column;
+    gap:5px;
+}
+
+.wishlist-card{
+    width:100%;
+    max-width: 1250px;
+    min-height:160px;
+
+    margin: 0 auto;
+    border:1px solid #000;
+    border-radius:10px;
+    background:rgba(243,243,243,0.38);
+
+    display:grid;
+    grid-template-columns: 2fr 1.5fr 1fr 1.5fr 2fr;
+    align-items:center;
+
+    padding:25px 30px;
+}
+
+.product-info{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.product-info img{
+    width:140px;
+    height:130px;
+    object-fit:cover;
+    border-radius:10px;
+    box-shadow:0 4px 4px rgba(0,0,0,0.25);
+}
+
+.product-name{
+    font-size:24px;
+    font-weight:700;
+}
+
+.price{
+    font-size:24px;
+    font-weight:700;
+}
+
+.date{
+    font-size:22px;
+    font-weight:600;
+}
+
+.stock-section{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.stock{
+    color:#F29B03;
+    font-size:20px;
+}
+
+.add-cart-btn{
+    width:185px;
+    height:60px;
+    border:none;
+    border-radius:25px;
+    background:#4CAF50;
+    font-size:20px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.add-cart-btn:hover{
+    transform:scale(1.03);
+}
+
+/* BOTTOM SECTION */
+
+.bottom-section{
+    margin-top:40px;
+    max-width:1250px;
+    margin-left:auto;
+    margin-right:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    padding: 0 10px;
+}
+
+/* LEFT */
+
+.left-bottom{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.left-bottom p{
+    font-size:20px;
+}
+
+.link-box{
+    width:260px;
+    height:48px;
+    border:1px solid rgba(0,0,0,0.4);
+    border-radius:15px;
+    padding:10px 20px;
+    font-size:18px;
+}
+
+.copy-btn{
+    width:185px;
+    height:60px;
+    border:none;
+    border-radius:25px;
+    background:#4CAF50;
+    font-size:20px;
+    cursor:pointer;
+}
+
+/* RIGHT */
+
+.right-bottom{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.clear-text{
+    font-size:20px;
+    color:#F29B03;
+    cursor:pointer;
+}
+
+.all-cart-btn{
+    width:185px;
+    height:60px;
+    border:none;
+    border-radius:25px;
+    background:#4CAF50;
+    font-size:20px;
+    cursor:pointer;
+}
+
+/* PRODUCT SECTION */
+
+.products{
+    margin-top:60px;
+}
+
+.products h2{
+    margin-bottom:20px;
+}
+
+.product-grid{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.product-card{
+    width:250px;
+    border:1px solid #ddd;
+    border-radius:15px;
+    padding:15px;
+    text-align:center;
+}
+
+.product-card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.product-card h3{
+    margin:15px 0 10px;
+}
+
+.product-card p{
+    margin-bottom:15px;
+    font-size:20px;
+    font-weight:700;
+}
+
+.wishlist-btn{
+    width:100%;
+    height:50px;
+    border:none;
+    border-radius:20px;
+    background:#4CAF50;
+    font-size:18px;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+    <!-- ================= HEADER ================= -->
+
+<header class="header">
+
+    <!-- TOP NAVBAR -->
+    <div class="top-navbar">
+
+        <!-- LOGO -->
+        <div class="logo">
+            <img src="images/logo.png" alt="Logo">
+        </div>
+
+        <!-- SEARCH BAR -->
+        <div class="search-wrapper">
+
+            <input type="text" placeholder="Search product category">
+
+            <div class="search-icon">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+
+        </div>
+
+        <!-- USER SECTION -->
+
+        <div class="user-section" id="userSection">
+            <a href="#" class="register-btn" id="openSignup"> 
+                Register
+            </a>
+        </div>
+
+    </div>  
+
+    <!-- MENU -->
+    <nav class="menu">
+
+        <a href="index.html">Home</a>
+
+        <a href="shopping.html">Shopping</a>
+
+        <a href="categories.html">Categories</a>
+
+        <a href="blog.html">Blogs</a>
+
+        <a href="contact.html">Contact us</a>
+
+        <a href="about.html">About us</a>
+
+    </nav>
+
+</header>
+
+<!-- ================= SIGNUP POPUP ================= -->
+
+<div class="popup" id="signupPopup">
+
+    <div class="popup-container">
+
+        <!-- IMAGE -->
+
+        <div class="popup-image">
+
+            <img src="images/signup.jpg" alt="">
+
+        </div>
+
+        <!-- FORM -->
+
+        <div class="popup-form">
+
+            <span class="close-popup"
+            id="closeSignup">
+
+                &times;
+
+            </span>
+
+            <h2>Sign Up</h2>
+
+            <!-- FULL NAME -->
+
+            <div class="input-box">
+
+                <label>Full Name</label>
+
+                <input type="text"
+                id="signupName">
+
+            </div>
+
+            <!-- EMAIL -->
+
+            <div class="input-box">
+
+                <label>Email</label>
+
+                <input type="email"
+                id="signupEmail">
+
+            </div>
+
+            <!-- PASSWORD -->
+
+            <div class="input-box">
+
+                <label>Password</label>
+
+                <input type="password"
+                id="signupPassword">
+
+            </div>
+
+            <!-- BUTTON -->
+
+            <button class="main-btn"
+            id="signupBtn">
+
+                Sign Up
+
+            </button>
+
+            <!-- LOGIN -->
+
+            <div class="bottom-text">
+
+                Already have an account ?
+
+                <a href="#"
+                id="openLogin">
+
+                    Log in
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= LOGIN POPUP ================= -->
+
+<div class="popup" id="loginPopup">
+
+    <div class="popup-container">
+
+        <!-- FORM -->
+
+        <div class="popup-form">
+
+            <span class="close-popup"
+            id="closeLogin">
+
+                &times;
+
+            </span>
+
+            <h2>Login</h2>
+
+            <!-- EMAIL -->
+
+            <div class="input-box">
+
+                <label>Email</label>
+
+                <input type="email"
+                id="loginEmail">
+
+            </div>
+
+            <!-- PASSWORD -->
+
+            <div class="input-box">
+
+                <label>Password</label>
+
+                <input type="password"
+                id="loginPassword">
+
+            </div>
+
+            <!-- BUTTON -->
+
+            <button class="main-btn"
+            id="loginBtn">
+
+                Login
+
+            </button>
+
+            <!-- CREATE ACCOUNT -->
+
+            <div class="bottom-text">
+
+                Don’t have an account ?
+
+                <a href="#"
+                id="backSignup">
+
+                    Create New Account
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- IMAGE -->
+
+        <div class="popup-image">
+
+            <img src="images/login.jpg" alt="">
+
+        </div>
+
+    </div>
+
+</div>
+<!-- ================= WISHLIST SECTION ================= -->
+ 
+<h1 class="wishlist-title">Wishlist Section</h1>
+
+<!-- HEADER -->
+
+<div class="wishlist-header">
+    <h3>Product</h3>
+    <h3>Names</h3>
+    <h3>Price</h3>
+    <h3>Date Added</h3>
+    <h3>Stock Status</h3>
+</div>
+
+<!-- WISHLIST ITEMS -->
+
+<div id="wishlistContainer"></div>
+
+<!-- BOTTOM -->
+
+<div class="bottom-section">
+
+    <!-- LEFT -->
+
+    <div class="left-bottom">
+
+        <p>Wishlist link</p>
+
+        <input type="text" class="link-box" value="http://example.com">
+
+        <button class="copy-btn" onclick="copyLink()">
+            Copy link
+        </button>
+
+    </div>
+
+    <!-- RIGHT -->
+
+    <div class="right-bottom">
+
+        <p class="clear-text" onclick="clearWishlist()">
+            Clear Wishlist
+        </p>
+
+        <button class="all-cart-btn" onclick="addAllToCart()">
+            Add to Cart
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ================= FOOTER SECTION ================= -->
+
+<footer class="footer-section">
+
+    <div class="footer-container">
+
+<div class="footer-brand">
+
+    <!-- SIDE IMAGE -->
+    <img src="images/login.jpg" alt=""
+    class="footer-side-image">
+
+    <!-- LOGO -->
+    <img src="images/logo.png" alt=""
+    class="footer-logo">
+
+    <!-- FOLLOW -->
+    <p class="follow-text">
+        Follow Us On :
+    </p>
+
+    <!-- SOCIAL -->
+    <div class="social-icons">
+
+        <a href="#">
+            <i class="fa-brands fa-facebook-f"></i>
+        </a>
+
+        <a href="#">
+            <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <a href="#">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+
+    </div>
+
+</div>
+        <!-- COMPANY -->
+
+        <div class="footer-links">
+
+            <h3>Company</h3>
+
+            <a href="#">About us</a>
+
+            <a href="#">Blog</a>
+
+            <a href="#">Contact us</a>
+
+            <a href="#">Career</a>
+
+        </div>
+
+        <!-- CUSTOMER SERVICE -->
+
+        <div class="footer-links">
+
+            <h3>Customer Service</h3>
+
+            <a href="#">My Account</a>
+
+            <a href="#">Track your order</a>
+
+            <a href="#">Return</a>
+
+            <a href="#">FAQ</a>
+
+        </div>
+
+        <!-- INFORMATION -->
+
+        <div class="footer-links">
+
+            <h3>Our Information</h3>
+
+            <a href="#">Privacy</a>
+
+            <a href="#">Terms & Conditions</a>
+
+            <a href="#">Return Policy</a>
+
+        </div>
+
+        <!-- CONTACT -->
+
+        <div class="footer-links">
+
+            <h3>Contact Info</h3>
+
+            <p>123-456-789</p>
+
+            <p>example@gmail.com</p>
+
+            <p>72, North Street</p>
+
+            <p>Mumbai-001</p>
+
+        </div>
+
+    </div>
+
+    <!-- BOTTOM -->
+
+    <div class="footer-bottom">
+
+        <p>© 2025 My Market. All rights reserved.</p>
+
+        <div class="footer-policy">
+
+            <a href="#">Terms & Conditions</a>
+
+            <span>|</span>
+
+            <a href="#">Privacy Policy</a>
+
+        </div>
+
+    </div>
+
+</footer>
+</div>
+<script src="script.js"></script>
+<script>
+    function renderWishlist(){
+
+    const container =
+    document.getElementById("wishlistContainer");
+
+    let wishlist =
+    JSON.parse(localStorage.getItem("wishlist")) || [];
+
+    container.innerHTML = "";
+
+    if(wishlist.length === 0){
+
+        container.innerHTML =
+        "<h2>Your wishlist is empty</h2>";
+
+        return;
+    }
+
+    wishlist.forEach((item,index)=>{
+
+        container.innerHTML += `
+
+        <div class="wishlist-card">
+
+            <div class="product-info">
+
+                <img src="${item.image}">
+
+                <div class="product-name">
+                    ${item.name}
+                </div>
+
+            </div>
+
+            <div></div>
+
+            <div class="price">
+                ${item.price}
+            </div>
+
+            <div class="date">
+                ${item.date}
+            </div>
+
+            <div class="stock-section">
+
+                <div class="stock">
+                    ${item.stock}
+                </div>
+
+                <button class="add-cart-btn"
+                onclick="addSingleToCart(${index})">
+
+                    Add to Cart
+
+                </button>
+
+            </div>
+
+        </div>
+
+        `;
+
+    });
+
+}
+
+/* ADD SINGLE PRODUCT TO CART */
+
+function addSingleToCart(index){
+
+    let wishlist =
+    JSON.parse(localStorage.getItem("wishlist")) || [];
+
+    let cart =
+    JSON.parse(localStorage.getItem("cart")) || [];
+
+    const item = wishlist[index];
+
+    const existingProduct =
+    cart.find(product => product.name === item.name);
+
+    if(existingProduct){
+
+        existingProduct.quantity += 1;
+
+    }else{
+
+        cart.push({
+
+            name: item.name,
+            price: item.price,
+            image: item.image,
+            quantity: 1
+
+        });
+
+    }
+
+    localStorage.setItem("cart", JSON.stringify(cart));
+
+    alert(item.name + " added to cart");
+
+}
+
+/* ADD ALL TO CART */
+
+function addAllToCart(){
+
+    let wishlist =
+    JSON.parse(localStorage.getItem("wishlist")) || [];
+
+    let cart =
+    JSON.parse(localStorage.getItem("cart")) || [];
+
+    wishlist.forEach((item)=>{
+
+        const existingProduct =
+        cart.find(product => product.name === item.name);
+
+        if(existingProduct){
+
+            existingProduct.quantity += 1;
+
+        }else{
+
+            cart.push({
+
+                name: item.name,
+                price: item.price,
+                image: item.image,
+                quantity: 1
+
+            });
+
+        }
+
+    });
+
+    localStorage.setItem("cart", JSON.stringify(cart));
+
+    alert("All items added to cart");
+
+}
+
+/* CLEAR WISHLIST */
+
+function clearWishlist(){
+
+    localStorage.removeItem("wishlist");
+
+    renderWishlist();
+
+}
+
+/* COPY LINK */
+
+function copyLink(){
+
+    const link =
+    document.querySelector(".link-box");
+
+    link.select();
+
+    document.execCommand("copy");
+
+    alert("Wishlist link copied");
+
+}
+
+/* START */
+
+renderWishlist();
+
+</script>
+</body>
+</html>

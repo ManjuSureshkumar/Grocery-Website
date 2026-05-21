@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+<title>Grocery Blog Page</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&family=Inclusive+Sans&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+<link rel="stylesheet" href="index.css">
+<style>
+    /* ================= CONTACT SECTION ================= */
+
+.contact-section{
+    width:100%;
+    padding:70px 80px 100px;
+    font-family:'Nunito Sans',sans-serif;
+    box-sizing:border-box;
+}
+
+/* ================= HEADER ================= */
+
+.contact-header{
+    width:100%;
+    max-width:1030px;
+    margin:0 auto 90px;
+    text-align:center;
+}
+
+.contact-header h1{
+    font-size:32px;
+    font-weight:600;
+    color:#000;
+    margin-bottom:35px;
+}
+
+.contact-header p{
+    font-size:24px;
+    font-family: 400;
+    line-height:1.2;
+    letter-spacing: normal;
+    color:#000;
+}
+
+/* ================= CONTENT ================= */
+
+.contact-content{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:70px;
+}
+
+/* ================= LEFT SIDE ================= */
+
+.contact-left{
+    flex:1;
+    padding-top:10px;
+}
+
+/* ================= CONTACT BOX ================= */
+
+.contact-box{
+    display:flex;
+    align-items:flex-start;
+    gap:35px;
+}
+
+/* ================= ADDRESS ================= */
+
+.address-box{
+    margin-bottom:120px;
+}
+
+.address-box img{
+    width:110px;
+    height:110px;
+    object-fit:contain;
+}
+
+.address-box h3{
+    font-size:34px;
+    font-weight:700;
+    margin-bottom:70px;
+    color:#000;
+}
+
+.address-box p{
+    font-size:26px;
+    line-height:38px;
+    color:#000;
+}
+
+/* ================= PHONE + SOCIAL ROW ================= */
+
+.bottom-contact-row{
+    display:flex;
+    align-items:flex-start;
+    gap:100px;
+}
+
+/* ================= SMALL BOX ================= */
+
+.small-box{
+    gap:28px;
+}
+
+.small-box img{
+    width:95px;
+    height:95px;
+    object-fit:contain;
+}
+
+.small-box h3{
+    font-size:32px;
+    font-weight:700;
+    margin-bottom:28px;
+    color:#000;
+}
+
+.small-box p{
+    font-size:24px;
+    line-height:36px;
+    color:#000;
+}
+
+/* ================= SOCIAL ================= */
+
+.social-box{
+    align-items:center;
+}
+
+.social-icons{
+    display:flex;
+    align-items:center;
+    gap:30px;
+    margin-bottom:20px;
+}
+
+.social-icons img{
+    width:38px;
+    height:38px;
+    object-fit:contain;
+}
+
+/* ================= RIGHT IMAGE ================= */
+
+.contact-right{
+    width:560px;
+    flex-shrink:0;
+}
+
+.contact-right img{
+    width:100%;
+    height:640px;
+    object-fit:cover;
+    border-radius:14px;
+}
+
+    </style>
+    </head>
+
+    <body>
+
+    <div class="container">
+        
+        <!-- ================= HEADER ================= -->
+    <header class="header">
+
+        <!-- TOP NAVBAR -->
+        <div class="top-navbar">
+
+            <!-- LOGO -->
+            <div class="logo">
+                <img src="images/logo.png" alt="Logo">
+            </div>
+
+            <!-- SEARCH BAR -->
+            <div class="search-wrapper">
+
+                <input type="text" placeholder="Search product category">
+
+                <div class="search-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+
+            </div>
+
+            <!-- USER SECTION -->
+
+            <div class="user-section" id="userSection">
+                <a href="#" class="register-btn" id="openSignup"> 
+                    Register
+                </a>
+            </div>
+
+        </div>  
+
+        <!-- MENU -->
+        <nav class="menu">
+
+            <a href="index.html">Home</a>
+
+            <a href="shopping.html">Shopping</a>
+
+            <a href="categories.html">Categories</a>
+
+            <a href="blog.html">Blogs</a>
+
+            <a href="contact.html">Contact us</a>
+
+            <a href="about.html">About us</a>
+
+        </nav>
+
+    </header>
+
+    <!-- ================= SIGNUP POPUP ================= -->
+
+    <div class="popup" id="signupPopup">
+
+        <div class="popup-container">
+
+            <!-- IMAGE -->
+
+            <div class="popup-image">
+
+                <img src="images/signup.jpg" alt="">
+
+            </div>
+
+            <!-- FORM -->
+
+            <div class="popup-form">
+
+                <span class="close-popup"
+                id="closeSignup">
+
+                    &times;
+
+                </span>
+
+                <h2>Sign Up</h2>
+
+                <!-- FULL NAME -->
+
+                <div class="input-box">
+
+                    <label>Full Name</label>
+
+                    <input type="text"
+                    id="signupName">
+
+                </div>
+
+                <!-- EMAIL -->
+
+                <div class="input-box">
+
+                    <label>Email</label>
+
+                    <input type="email"
+                    id="signupEmail">
+
+                </div>
+
+                <!-- PASSWORD -->
+
+                <div class="input-box">
+
+                    <label>Password</label>
+
+                    <input type="password"
+                    id="signupPassword">
+
+                </div>
+
+                <!-- BUTTON -->
+
+                <button class="main-btn"
+                id="signupBtn">
+
+                    Sign Up
+
+                </button>
+
+                <!-- LOGIN -->
+
+                <div class="bottom-text">
+
+                    Already have an account ?
+
+                    <a href="#"
+                    id="openLogin">
+
+                        Log in
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ================= LOGIN POPUP ================= -->
+
+    <div class="popup" id="loginPopup">
+
+        <div class="popup-container">
+
+            <!-- FORM -->
+
+            <div class="popup-form">
+
+                <span class="close-popup"
+                id="closeLogin">
+
+                    &times;
+
+                </span>
+
+                <h2>Login</h2>
+
+                <!-- EMAIL -->
+
+                <div class="input-box">
+
+                    <label>Email</label>
+
+                    <input type="email"
+                    id="loginEmail">
+
+                </div>
+
+                <!-- PASSWORD -->
+
+                <div class="input-box">
+
+                    <label>Password</label>
+
+                    <input type="password"
+                    id="loginPassword">
+
+                </div>
+
+                <!-- BUTTON -->
+
+                <button class="main-btn"
+                id="loginBtn">
+
+                    Login
+
+                </button>
+
+                <!-- CREATE ACCOUNT -->
+
+                <div class="bottom-text">
+
+                    Don’t have an account ?
+
+                    <a href="#"
+                    id="backSignup">
+
+                        Create New Account
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- IMAGE -->
+
+            <div class="popup-image">
+                <img src="images/login.jpg" alt="">
+            </div>
+        </div>
+    </div>
+    <!-- ================= CONTACT SECTION ================= -->
+
+<section class="contact-section">
+
+    <!-- CONTACT HEADER -->
+    <div class="contact-header">
+
+        <h1>Contact Us</h1>
+
+        <p>
+            We’re here to help you make your house feel like home.
+            <br><br>
+            Whether you have questions about a product, need help with your
+            order, or simply want advice on styling your space —
+            <strong>our team is ready to assist.</strong>
+        </p>
+
+    </div>
+
+    <!-- CONTACT CONTENT -->
+    <div class="contact-content">
+
+        <!-- LEFT SIDE -->
+        <div class="contact-left">
+
+            <!-- ADDRESS -->
+            <div class="contact-box address-box">
+
+                <img src="images/address.png" alt="location">
+
+                <div>
+
+                    <h3>Address:</h3>
+
+                    <p>
+                        123 Creative learn street,
+                        Roman City, TX 54321
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- PHONE + SOCIAL SAME ROW -->
+            <div class="bottom-contact-row">
+
+                <!-- PHONE -->
+                <div class="contact-box small-box">
+
+                    <img src="images/phone.png" alt="phone">
+
+                    <div>
+
+                        <h3>Phone:</h3>
+
+                        <p>+1 234 567 890</p>
+
+                    </div>
+
+                </div>
+
+                <!-- SOCIAL -->
+                <div class="contact-box small-box social-box">
+
+                    <img src="images/socialicon.png" alt="social">
+
+                    <div>
+
+                        <div class="social-icons">
+
+                            <img src="images/instagram.png" alt="">
+                            <img src="images/facebook.png" alt="">
+
+                        </div>
+
+                        <p>[Instagram , Facebook]</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- RIGHT IMAGE -->
+        <div class="contact-right">
+
+            <img src="images/cont-1.jpg" alt="">
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= FOOTER SECTION ================= -->
+
+    <footer class="footer-section">
+
+        <div class="footer-container">
+
+    <div class="footer-brand">
+
+        <!-- SIDE IMAGE -->
+        <img src="images/login.jpg" alt=""
+        class="footer-side-image">
+
+        <!-- LOGO -->
+        <img src="images/logo.png" alt=""
+        class="footer-logo">
+
+        <!-- FOLLOW -->
+        <p class="follow-text">
+            Follow Us On :
+        </p>
+
+        <!-- SOCIAL -->
+        <div class="social-icons">
+
+            <a href="#">
+                <i class="fa-brands fa-facebook-f"></i>
+            </a>
+
+            <a href="#">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="#">
+                <i class="fa-brands fa-whatsapp"></i>
+            </a>
+
+        </div>
+
+    </div>
+            <!-- COMPANY -->
+
+            <div class="footer-links">
+
+                <h3>Company</h3>
+
+                <a href="#">About us</a>
+
+                <a href="#">Blog</a>
+
+                <a href="#">Contact us</a>
+
+                <a href="#">Career</a>
+
+            </div>
+
+            <!-- CUSTOMER SERVICE -->
+
+            <div class="footer-links">
+
+                <h3>Customer Service</h3>
+
+                <a href="#">My Account</a>
+
+                <a href="#">Track your order</a>
+
+                <a href="#">Return</a>
+
+                <a href="#">FAQ</a>
+
+            </div>
+
+            <!-- INFORMATION -->
+
+            <div class="footer-links">
+
+                <h3>Our Information</h3>
+
+                <a href="#">Privacy</a>
+
+                <a href="#">Terms & Conditions</a>
+
+                <a href="#">Return Policy</a>
+
+            </div>
+
+            <!-- CONTACT -->
+
+            <div class="footer-links">
+
+                <h3>Contact Info</h3>
+
+                <p>123-456-789</p>
+
+                <p>example@gmail.com</p>
+
+                <p>72, North Street</p>
+
+                <p>Mumbai-001</p>
+
+            </div>
+
+        </div>
+
+        <!-- BOTTOM -->
+
+        <div class="footer-bottom">
+
+            <p>© 2025 My Market. All rights reserved.</p>
+
+            <div class="footer-policy">
+
+                <a href="#">Terms & Conditions</a>
+
+                <span>|</span>
+
+                <a href="#">Privacy Policy</a>
+
+            </div>
+
+        </div>
+
+    </footer>
+    </div>
+    <script src="script.js"></script>
+    </body>
+    </html>

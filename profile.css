@@ -1,0 +1,213 @@
+/* ================= TITLE ================= */
+
+.page-title{
+    text-align:center;
+    font-size:40px;
+    font-family:'Crimson Text',serif;
+    font-weight:600;
+    margin-top:40px;
+}
+
+/* ================= ACCOUNT SECTION ================= */
+
+.account-section{
+    width: 100%;
+    display:flex;
+    align-items:flex-start;
+
+    gap:70px;
+
+    padding:50px 120px;
+
+    box-sizing:border-box;
+}
+
+/* ================= SIDEBAR ================= */
+
+.sidebar{
+    width:414px;
+    flex-shrink: 0;
+}
+
+.sidebar-box{
+    width:100%;
+    height:100px;
+    border-radius:15px;
+    border:1px solid #000;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-bottom:35px;
+    font-size:28px;
+    font-family:'Crimson Text',serif;
+    font-weight:600;
+    cursor:pointer;
+}
+
+.sidebar-box.active{
+    background:#000;
+    color:#fff;
+}
+
+.sidebar-box.green{
+    background:#4CAF50;
+    color:#fff;
+}
+
+/* ================= FORM ================= */
+
+.form-section{
+    width:773px;
+}
+
+.form-row{
+    display:flex;
+    justify-content:space-between;
+    gap:35px;
+}
+
+.form-group{
+    margin-bottom:35px;
+    width:100%;
+}
+
+.form-group label{
+    display:block;
+    margin-bottom:12px;
+    font-size:24px;
+    font-family:'Crimson Text',serif;
+}
+
+.form-group input,
+.form-group select{
+    width:100%;
+    height:71px;
+    border-radius:15px;
+    border:1px solid #000;
+    padding:0 20px;
+    font-size:20px;
+    background:#fff;
+    outline:none;
+}
+
+.update-btn{
+    width:336px;
+    height:71px;
+    background:#4CAF50;
+    border:1px solid #000;
+    border-radius:25px;
+    color:#fff;
+    font-size:24px;
+    font-family:'Crimson Text',serif;
+    cursor:pointer;
+}
+
+/* ================= PROFILE IMAGE ================= */
+
+.profile-top{
+    position:absolute;
+    right:80px;
+    top:180px;
+}
+
+.profile-top img{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+/* LOGOUT BOX */
+
+.logout-box{
+    width:100%;
+    height:500px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+
+    padding-left:20px;
+}
+
+.logout-box h2{
+    font-size:36px;
+    font-family:'Crimson Text',serif;
+    font-weight:400;
+
+    margin-bottom:50px;
+}
+
+.logout-box p{
+    font-size:24px;
+    font-family:'Crimson Text',serif;
+
+    color:rgba(0,0,0,0.76);
+
+    margin-bottom:60px;
+}
+
+.logout-confirm-btn{
+    width:289px;
+    height:85px;
+
+    background:#4CAF50;
+
+    border:none;
+    border-radius:17px;
+
+    color:#fff;
+
+    font-size:24px;
+    font-family:'Crimson Text',serif;
+
+    cursor:pointer;
+}
+/* PASSWORD FORM */
+
+.password-form{
+    width:100%;
+    padding-top:20px;
+}
+
+.password-form .form-group{
+    margin-bottom:35px;
+}
+
+.password-form label{
+    display:block;
+    margin-bottom:12px;
+
+    font-size:24px;
+    font-family:'Crimson Text',serif;
+}
+
+.password-form input{
+    width:100%;
+    height:63px;
+
+    border:1px solid #000;
+    border-radius:15px;
+
+    padding:0 20px;
+
+    font-size:20px;
+
+    outline:none;
+}
+
+.forget-password{
+    text-align:right;
+
+    font-size:24px;
+
+    font-family:'Crimson Text',serif;
+
+    margin-top:-10px;
+    margin-bottom:30px;
+
+    cursor:pointer;
+}
+.sidebar-link{
+    text-decoration:none;
+}

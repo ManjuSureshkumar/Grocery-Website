@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+<title>Grocery Blog Page</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&family=Inclusive+Sans&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+<link rel="stylesheet" href="index.css">
+<link rel="stylesheet" href="profile.css">
+ 
+</head>
+<body>
+
+<div class="container">
+<!-- ================= HEADER ================= -->
+    <header class="header">
+    <!-- TOP NAVBAR -->
+        <div class="top-navbar">
+            <!-- LOGO -->
+            <div class="logo">
+                <img src="images/logo.png" alt="Logo">
+            </div>
+            <!-- SEARCH BAR -->
+            <div class="search-wrapper">
+                <input type="text" placeholder="Search product category">
+                <div class="search-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+            <!-- USER SECTION -->
+            <div class="user-section" id="userSection">
+                <a href="#" class="register-btn" id="openSignup"> 
+                    Register
+                </a>
+            </div>
+        </div>  
+        <!-- MENU -->
+        <nav class="menu">
+            <a href="index.html">Home</a>
+            <a href="shopping.html">Shopping</a>
+            <a href="categories.html">Categories</a>
+            <a href="blog.html">Blogs</a>
+            <a href="contact.html">Contact us</a>
+            <a href="about.html">About us</a>
+        </nav>
+    </header>
+    <!-- ================= SIGNUP POPUP ================= -->
+    <div class="popup" id="signupPopup">
+        <div class="popup-container">
+            <!-- IMAGE -->
+            <div class="popup-image">
+                <img src="images/signup.jpg" alt="">
+            </div>
+            <!-- FORM -->
+            <div class="popup-form">
+                <span class="close-popup" id="closeSignup">
+                    &times;
+                </span>
+                <h2>Sign Up</h2>
+                <!-- FULL NAME -->
+                <div class="input-box">
+                    <label>Full Name</label>
+                    <input type="text" id="signupName">
+                </div>
+                <!-- EMAIL -->
+                <div class="input-box">
+                    <label>Email</label>
+                    <input type="email" id="signupEmail">
+                </div>
+                <!-- PASSWORD -->
+                <div class="input-box">
+                    <label>Password</label>
+                    <input type="password" id="signupPassword">
+                </div>
+                <!-- BUTTON -->
+                <button class="main-btn" id="signupBtn">
+                    Sign Up
+                </button>
+                <!-- LOGIN -->
+                <div class="bottom-text">
+                    Already have an account ?
+                    <a href="#"id="openLogin">
+                        Log in
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= LOGIN POPUP ================= -->
+    <div class="popup" id="loginPopup">
+        <div class="popup-container">
+            <!-- FORM -->
+            <div class="popup-form">
+                <span class="close-popup" id="closeLogin">
+                    &times;
+                </span>
+                <h2>Login</h2>
+                <!-- EMAIL -->
+                <div class="input-box">
+                    <label>Email</label>
+                    <input type="email" id="loginEmail">
+                </div>
+                <!-- PASSWORD -->
+                <div class="input-box">
+                    <label>Password</label>
+                    <input type="password" id="loginPassword">
+                </div>
+                <!-- BUTTON -->
+                <button class="main-btn" id="loginBtn">
+                    Login
+                </button>
+                <!-- CREATE ACCOUNT -->
+                <div class="bottom-text">
+                    Don’t have an account ?
+                    <a href="#" id="backSignup">
+                        Create New Account
+                    </a>
+                </div>
+            </div>
+            <!-- IMAGE -->
+            <div class="popup-image">
+                <img src="images/login.jpg" alt="">
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= ACCOUNT SECTION ================= -->
+     
+    <!-- TITLE -->
+
+    <h1 class="page-title">My Account</h1>
+
+    <!-- ACCOUNT SECTION -->
+
+    <div class="account-section">
+
+        <!-- SIDEBAR -->
+
+        <div class="sidebar">
+
+            <div class="sidebar-box active"id="personalBtn">
+                Personal Information
+            </div>
+
+            <a href="invoice.html" class="sidebar-link">
+
+                <div class="sidebar-box green" id="orderBtn">
+                    My Order
+                </div>
+
+            </a>
+
+            <div class="sidebar-box green" id ="passwordBtn">
+                Password Manager
+            </div>
+
+            <div class="sidebar-box green" id="logoutBtn">
+                Logout
+            </div>
+
+        </div>
+
+        <!-- FORM -->
+
+        <div class="form-section" id="rightContent">
+
+            <div class="personalForm">
+             <div class="form-row">
+
+                <div class="form-group">
+                    <label>First Name</label>
+                    <input type="text" placeholder="Enter first name">
+                </div>
+
+                <div class="form-group">
+                    <label>Last Name</label>
+                    <input type="text" placeholder="Enter last name">
+                </div>
+
+            </div>
+
+            <div class="form-group">
+                <label>E-mail</label>
+                <input type="email" placeholder="Enter your e-mail">
+            </div>
+
+            <div class="form-group">
+                <label>Phone</label>
+                <input type="text" placeholder="Enter phone number">
+            </div>
+
+            <div class="form-group">
+                <label>Gender</label>
+
+                <select>
+                    <option>Select Gender</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Other</option>
+                </select>
+            </div>
+
+            <button class="update-btn">
+                Update Change
+            </button>
+
+        </div>
+
+    </div>
+
+</div>  
+
+    <!-- ================= FOOTER SECTION ================= -->
+
+    <footer class="footer-section">
+        <div class="footer-container">
+    <div class="footer-brand">
+        <!-- SIDE IMAGE -->
+        <img src="images/login.jpg" alt="" class="footer-side-image">
+        <!-- LOGO -->
+        <img src="images/logo.png" alt=""  class="footer-logo">
+        <!-- FOLLOW -->
+        <p class="follow-text">
+            Follow Us On :
+        </p>
+
+        <!-- SOCIAL -->
+        <div class="social-icons">
+
+            <a href="#">
+                <i class="fa-brands fa-facebook-f"></i>
+            </a>
+
+            <a href="#">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="#">
+                <i class="fa-brands fa-whatsapp"></i>
+            </a>
+
+        </div>
+    </div>
+    <!-- COMPANY -->
+    <div class="footer-links">
+
+        <h3>Company</h3>
+        <a href="about.html">About us</a>
+
+        <a href="blog.html">Blog</a>
+
+        <a href="contact.html">Contact us</a>
+
+        <a href="#">Career</a>
+
+    </div>
+
+    <!-- CUSTOMER SERVICE -->
+
+    <div class="footer-links">
+
+        <h3>Customer Service</h3>
+
+        <a href="#">My Account</a>
+
+        <a href="#">Track your order</a>
+
+        <a href="#">Return</a>
+
+        <a href="#">FAQ</a>
+
+    </div>
+
+    <!-- INFORMATION -->
+
+    <div class="footer-links">
+
+        <h3>Our Information</h3>
+
+        <a href="#">Privacy</a>
+
+        <a href="#">Terms & Conditions</a>
+
+        <a href="#">Return Policy</a>
+
+    </div>
+
+    <!-- CONTACT -->
+
+    <div class="footer-links">
+
+        <h3>Contact Info</h3>
+
+        <p>123-456-789</p>
+
+        <p>example@gmail.com</p>
+
+        <p>72, North Street</p>
+
+        <p>Mumbai-001</p>
+
+    </div>
+
+</div>
+
+<!-- BOTTOM -->
+
+    <div class="footer-bottom">
+
+        <p>© 2025 My Market. All rights reserved.</p>
+
+        <div class="footer-policy">
+
+            <a href="#">Terms & Conditions</a>
+
+            <span>|</span>
+
+                <a href="#">Privacy Policy</a>
+
+            </div>
+
+        </div>
+
+</footer>
+</div>
+<script src="script.js"></script>
+<script>
+
+/* PASSWORD MANAGER */
+
+const passwordBtn =
+document.getElementById("passwordBtn");
+
+const personalBtn =
+document.getElementById("personalBtn");
+
+const rightContent =
+document.getElementById("rightContent");
+
+/* PASSWORD FORM */
+
+passwordBtn.addEventListener("click", () => {
+
+    rightContent.innerHTML = `
+
+    <div class="password-form">
+
+        <div class="form-group">
+
+            <label>Password*</label>
+
+            <input 
+            type="password" 
+            placeholder="Enter Password">
+
+        </div>
+
+        <div class="forget-password" style="color: #ff0000;">
+           *Forget Password
+        </div>
+
+        <div class="form-group">
+
+            <label>New Password*</label>
+
+            <input 
+            type="password" 
+            placeholder="Enter Password">
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Confirm New Password</label>
+
+            <input 
+            type="password" 
+            placeholder="Enter Password">
+
+        </div>
+
+        <button class="update-btn">
+            Update Password
+        </button>
+
+    </div>
+
+    `;
+
+    /* ACTIVE SIDEBAR */
+
+    personalBtn.classList.remove("active");
+
+    passwordBtn.classList.add("active");
+
+});
+
+/* PERSONAL INFORMATION */
+
+personalBtn.addEventListener("click", () => {
+
+    location.reload();
+
+});
+
+/* LOGOUT */
+
+const logoutBtn =
+document.getElementById("logoutBtn");
+
+logoutBtn.addEventListener("click", () => {
+
+    rightContent.innerHTML = `
+
+    <div class="logout-box">
+
+        <h2>Log Out</h2>
+
+        <p>
+            Are you sure, you want to log out?
+        </p>
+
+        <button class="logout-confirm-btn">
+            Yes, Logout
+        </button>
+
+    </div>
+
+    `;
+
+    /* ACTIVE SIDEBAR */
+
+    personalBtn.classList.remove("active");
+
+    passwordBtn.classList.remove("active");
+
+    logoutBtn.classList.add("active");
+
+});
+
+/* ================= UPDATE PROFILE ================= */
+
+document.addEventListener("click", function(e){
+
+    /* UPDATE PROFILE */
+
+    if(e.target.classList.contains("update-btn")){
+
+        alert("Profile Updated Successfully!");
+
+    }
+
+});
+
+
+/* ================= FORGET PASSWORD ================= */
+
+document.addEventListener("click", function(e){
+
+    if(e.target.classList.contains("forget-password")){
+
+        const email = prompt(
+            "Enter your registered email"
+        );
+
+        if(email){
+
+            alert(
+                "Password reset link sent to " + email
+            );
+
+        }
+
+    }
+
+});
+
+//* ================= LOGOUT FUNCTION ================= */
+
+document.addEventListener("click", function(e){
+
+    if(
+        e.target.classList.contains(
+            "logout-confirm-btn"
+        )
+    ){
+
+        /* REMOVE LOGIN STATUS */
+
+        localStorage.removeItem("isLoggedIn");
+
+        /* CHANGE NAVBAR */
+
+        const userSection =
+        document.getElementById("userSection");
+
+        userSection.innerHTML = `
+
+        <a href="#"
+        class="register-btn"
+        id="openSignup">
+
+            Register
+
+        </a>
+
+        `;
+
+        /* CLOSE PROFILE PAGE */
+
+        alert("Logout Successfully!");
+
+        location.reload();
+
+        window.location.href = "index.html";
+
+    }
+
+});
+
+</script>
+</body>
+</html>

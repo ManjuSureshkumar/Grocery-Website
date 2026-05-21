@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+<title>Grocery Blog Page</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&family=Inclusive+Sans&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+<link rel="stylesheet" href="index.css">
+<style>
+
+/* ================= STEP ================= */
+
+.cart-steps{
+    width:850px;
+    height:90px;
+    background:#4CAF50;
+    border-radius:10px;
+    margin:0 auto 50px;
+    display:flex;
+    align-items:center;
+    justify-content:space-around;
+    color:#fff;
+}
+
+.step{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:20px;
+    font-weight:600;
+}
+
+.step-circle{
+    width:20px;
+    height:20px;
+    border-radius:50%;
+    background:#fff;
+}
+
+.active-step .step-circle{
+    background:#4CAF50;
+    border:5px solid #fff;
+}
+
+/* ================= MAIN ================= */
+
+.cart-container{
+    width:100%;
+    max-width:1350px;
+    margin:auto;
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    gap:30px;
+}
+
+/* ================= LEFT ================= */
+
+.cart-left{
+    width:850px;
+}
+
+/* ================= HEADER ================= */
+
+.cart-header{
+    width:100%;
+    height:90px;
+    background:#4CAF50;
+    border-radius:10px 10px 0 0;
+    display:grid;
+    grid-template-columns:180px 1fr 180px 120px;
+    align-items:center;
+    padding:0 25px;
+    font-size:24px;
+    font-weight:700;
+}
+
+/* ================= ITEM ================= */
+
+.cart-item{
+    width:100%;
+    height:160px;
+    background:#fff;
+    border:1px solid #ccc;
+    border-top:none;
+    display:grid;
+    grid-template-columns:180px 1fr 180px 120px;
+    align-items:center;
+    padding:0 25px;
+}
+
+.cart-item:last-child{
+    border-radius:0 0 10px 10px;
+}
+
+.cart-item img{
+    width:120px;
+    height:120px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.cart-name{
+    font-size:24px;
+    font-weight:600;
+}
+
+.cart-price{
+    font-size:24px;
+    font-weight:700;
+}
+
+/* ================= QUANTITY ================= */
+
+.quantity-box{
+    width:130px;
+    height:45px;
+    border:1px solid #000;
+    border-radius:50px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 10px;
+}
+
+.qty-btn{
+    width:30px;
+    height:30px;
+    border:none;
+    background:none;
+    font-size:28px;
+    cursor:pointer;
+}
+
+.qty-number{
+    font-size:22px;
+    font-weight:700;
+}
+
+/* ================= ACTIONS ================= */
+
+.cart-actions{
+    margin-top:30px;
+    display:flex;
+    align-items:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.coupon-input{
+    width:200px;
+    height:50px;
+    border:1px solid #ccc;
+    border-radius:40px;
+    padding:0 18px;
+    font-size:20px;
+    text-align: center;
+}
+
+.apply-btn{
+    width:200px;
+    height:60px;
+    border:none;
+    border-radius:40px;
+    background:#4CAF50;
+    font-size:20px;
+    text-decoration:none;
+    color:black;
+    align-items:center;
+    display: flex;
+    justify-content:center;
+}
+
+.clear-cart{
+    text-decoration:none;
+    color:#F29B03;
+    font-size:20px;
+    position:relative;
+    padding-bottom: 10px;
+    font-family: 400;
+    cursor:pointer;
+    display: inline-block;
+    line-height: 1.2;
+}
+
+/* LINE */
+
+.clear-cart::after{
+    content:"";
+    position:absolute;
+
+    left:0;
+    bottom:0;
+
+    width:100%;
+    height:2px;
+
+    background:black;    }
+
+/* LEFT DOT */
+
+.clear-cart::before{
+    content:"";
+
+    position:absolute;
+
+    left:-2px;
+    bottom:-1px;
+
+    width:5px;
+    height:5px;
+    background:black;
+
+    border-radius:50%;
+}
+
+/* RIGHT DOT */
+
+.clear-cart span{
+    position:absolute;
+
+    right:-5px;
+    bottom:-1px;
+
+    width:5px;
+    height:4px;
+
+    background:black;
+
+    border-radius:50%;
+}
+
+
+/* ================= SUMMARY ================= */
+
+.cart-summary{
+    width:430px;
+    min-height:435px;
+    background:#fff;
+    border:1px solid #ccc;
+    border-radius:10px;
+    padding:30px;
+}
+
+.cart-summary h2{
+    font-size:36px;
+    margin-bottom:25px;
+}
+
+.summary-row{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:18px;
+    font-size:24px;
+}
+
+.total{
+    border-top:1px solid #ccc;
+    padding-top:20px;
+    margin-top:20px;
+    font-weight:700;
+}
+
+.checkout-btn{
+    width:100%;
+    height:60px;
+    background:#000;
+    color:#fff;
+    border:none;
+    border-radius:10px;
+    font-size:22px;
+    margin-top:25px;
+    cursor:pointer;
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+<!-- ================= HEADER ================= -->
+    <header class="header">
+    <!-- TOP NAVBAR -->
+        <div class="top-navbar">
+            <!-- LOGO -->
+            <div class="logo">
+                <img src="images/logo.png" alt="Logo">
+            </div>
+            <!-- SEARCH BAR -->
+            <div class="search-wrapper">
+                <input type="text" placeholder="Search product category">
+                <div class="search-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+            <!-- USER SECTION -->
+            <div class="user-section" id="userSection">
+                <a href="#" class="register-btn" id="openSignup"> 
+                    Register
+                </a>
+            </div>
+        </div>  
+        <!-- MENU -->
+        <nav class="menu">
+            <a href="index.html">Home</a>
+            <a href="shopping.html">Shopping</a>
+            <a href="categories.html">Categories</a>
+            <a href="blog.html">Blogs</a>
+            <a href="contact.html">Contact us</a>
+            <a href="about.html">About us</a>
+        </nav>
+    </header>
+    <!-- ================= SIGNUP POPUP ================= -->
+    <div class="popup" id="signupPopup">
+        <div class="popup-container">
+            <!-- IMAGE -->
+            <div class="popup-image">
+                <img src="images/signup.jpg" alt="">
+            </div>
+            <!-- FORM -->
+            <div class="popup-form">
+                <span class="close-popup" id="closeSignup">
+                    &times;
+                </span>
+                <h2>Sign Up</h2>
+                <!-- FULL NAME -->
+                <div class="input-box">
+                    <label>Full Name</label>
+                    <input type="text" id="signupName">
+                </div>
+                <!-- EMAIL -->
+                <div class="input-box">
+                    <label>Email</label>
+                    <input type="email" id="signupEmail">
+                </div>
+                <!-- PASSWORD -->
+                <div class="input-box">
+                    <label>Password</label>
+                    <input type="password" id="signupPassword">
+                </div>
+                <!-- BUTTON -->
+                <button class="main-btn" id="signupBtn">
+                    Sign Up
+                </button>
+                <!-- LOGIN -->
+                <div class="bottom-text">
+                    Already have an account ?
+                    <a href="#"id="openLogin">
+                        Log in
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= LOGIN POPUP ================= -->
+    <div class="popup" id="loginPopup">
+        <div class="popup-container">
+            <!-- FORM -->
+            <div class="popup-form">
+                <span class="close-popup" id="closeLogin">
+                    &times;
+                </span>
+                <h2>Login</h2>
+                <!-- EMAIL -->
+                <div class="input-box">
+                    <label>Email</label>
+                    <input type="email" id="loginEmail">
+                </div>
+                <!-- PASSWORD -->
+                <div class="input-box">
+                    <label>Password</label>
+                    <input type="password" id="loginPassword">
+                </div>
+                <!-- BUTTON -->
+                <button class="main-btn" id="loginBtn">
+                    Login
+                </button>
+                <!-- CREATE ACCOUNT -->
+                <div class="bottom-text">
+                    Don’t have an account ?
+                    <a href="#" id="backSignup">
+                        Create New Account
+                    </a>
+                </div>
+            </div>
+            <!-- IMAGE -->
+            <div class="popup-image">
+                <img src="images/login.jpg" alt="">
+            </div>
+        </div>
+    </div>
+
+<!-- ================= STEP ================= -->
+
+<div class="cart-steps">
+
+    <div class="step active-step">
+        <div class="step-circle"></div>
+        <span>Product Cart</span>
+    </div>
+
+    <div class="step">
+        <div class="step-circle"></div>
+        <span>Checkout Page</span>
+    </div>
+
+    <div class="step">
+        <div class="step-circle"></div>
+        <span>Payment Page</span>
+    </div>
+
+</div>
+
+<!-- ================= MAIN ================= -->
+
+<div class="cart-container">
+
+    <!-- ================= LEFT ================= -->
+
+    <div class="cart-left">
+
+        <!-- HEADER -->
+
+        <div class="cart-header">
+
+            <span>Product</span>
+            <span>Name</span>
+            <span>Quantity</span>
+            <span>Price</span>
+
+        </div>
+
+        <!-- ITEM 1 -->
+
+        <div id="cart-item"></div>  
+
+            
+        <!-- ACTIONS -->
+
+        <div class="cart-actions">
+
+            <input type="text"
+            placeholder="Coupon code"
+            class="coupon-input">
+
+            <a href="#" class="apply-btn">
+                Apply Coupon
+            </a>
+
+            <a href="#" class="clear-cart">
+                Clear Shopping Cart
+                <span></span>
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- ================= SUMMARY ================= -->
+
+    <div class="cart-summary">
+
+        <h2>Order Summary</h2>
+
+        <div class="summary-row">
+            <span>Items</span>
+            <span id="totalItems">0</span>
+        </div>
+
+        <div class="summary-row">
+            <span>Subtotal</span>
+            <span id="subtotal">$0</span>
+        </div>
+
+        <div class="summary-row">
+            <span>Shipping</span>
+            <span id="shipping">$0</span>
+        </div>
+
+        <div class="summary-row">
+            <span>Taxes</span>
+            <span id="taxes">$0</span>
+        </div>
+
+        <div class="summary-row">
+            <span>Coupon Discount</span>
+            <span id="couponDiscount">$100</span>
+        </div>
+
+        <div class="summary-row total">
+            <span>Total</span>
+            <span id="grandTotal">$0</span>
+        </div>
+
+        <button class="checkout-btn" onclick="proceedToCheckout()">
+            Proceed to Checkout
+        </button>
+
+    </div>
+
+</div>
+
+    <!-- ================= FOOTER SECTION ================= -->
+
+    <footer class="footer-section">
+        <div class="footer-container">
+    <div class="footer-brand">
+        <!-- SIDE IMAGE -->
+        <img src="images/login.jpg" alt="" class="footer-side-image">
+        <!-- LOGO -->
+        <img src="images/logo.png" alt=""  class="footer-logo">
+        <!-- FOLLOW -->
+        <p class="follow-text">
+            Follow Us On :
+        </p>
+
+        <!-- SOCIAL -->
+        <div class="social-icons">
+
+            <a href="#">
+                <i class="fa-brands fa-facebook-f"></i>
+            </a>
+
+            <a href="#">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="#">
+                <i class="fa-brands fa-whatsapp"></i>
+            </a>
+
+        </div>
+    </div>
+    <!-- COMPANY -->
+    <div class="footer-links">
+
+        <h3>Company</h3>
+        <a href="about.html">About us</a>
+
+        <a href="blog.html">Blog</a>
+
+        <a href="contact.html">Contact us</a>
+
+        <a href="#">Career</a>
+
+    </div>
+
+    <!-- CUSTOMER SERVICE -->
+
+    <div class="footer-links">
+
+        <h3>Customer Service</h3>
+
+        <a href="#">My Account</a>
+
+        <a href="#">Track your order</a>
+
+        <a href="#">Return</a>
+
+        <a href="#">FAQ</a>
+
+    </div>
+
+    <!-- INFORMATION -->
+
+    <div class="footer-links">
+
+        <h3>Our Information</h3>
+
+        <a href="#">Privacy</a>
+
+        <a href="#">Terms & Conditions</a>
+
+        <a href="#">Return Policy</a>
+
+    </div>
+
+    <!-- CONTACT -->
+
+    <div class="footer-links">
+
+        <h3>Contact Info</h3>
+
+        <p>123-456-789</p>
+
+        <p>example@gmail.com</p>
+
+        <p>72, North Street</p>
+
+        <p>Mumbai-001</p>
+
+    </div>
+
+</div>
+
+<!-- BOTTOM -->
+
+    <div class="footer-bottom">
+
+        <p>© 2025 My Market. All rights reserved.</p>
+
+        <div class="footer-policy">
+
+            <a href="#">Terms & Conditions</a>
+
+            <span>|</span>
+
+                <a href="#">Privacy Policy</a>
+
+            </div>
+
+        </div>
+
+</footer>
+</div>
+<script src="script.js"></script>
+<script>
+function loadCart(){
+
+    const cartItemsContainer =
+    document.getElementById("cart-item");
+
+    let cart =
+    JSON.parse(localStorage.getItem("cart")) || [];
+
+    cartItemsContainer.innerHTML = "";
+
+    let totalItems = 0;
+    let subtotal = 0;
+
+    if(cart.length === 0){
+
+        cartItemsContainer.innerHTML =
+        "<h2>Your cart is empty</h2>";
+
+        document.getElementById("totalItems").innerText = 0;
+        document.getElementById("subtotal").innerText = "$0";
+        document.getElementById("shipping").innerText = "$0";
+        document.getElementById("taxes").innerText = "$0";
+        document.getElementById("couponDiscount").innerText = "$0";
+        document.getElementById("grandTotal").innerText = "$0";
+        
+        return;
+    }
+
+    cart.forEach((item,index)=>{
+
+        const price = parseFloat(item.price.replace("$",""));
+
+        subtotal += price * item.quantity;
+        totalItems += item.quantity;
+
+        cartItemsContainer.innerHTML += `
+
+        <div class="cart-item">
+
+            <img src="${item.image}" alt="">
+
+            <div class="cart-name">
+                ${item.name}
+            </div>
+
+            <div class="quantity-box">
+
+                <button class="qty-btn"
+                onclick="decreaseQty(${index})">-</button>
+
+                <span class="qty-number">
+                    ${item.quantity}
+                </span>
+
+                <button class="qty-btn"
+                onclick="increaseQty(${index})">+</button>
+
+            </div>
+
+            <div class="cart-price">
+                ${item.price}
+            </div>
+
+        </div>
+
+        `;
+    });
+    /* ================= SUMMARY ================= */
+
+    let shipping = 20;
+    let taxes = subtotal * 0.1;
+    let couponDiscount = 100;
+    let grandTotal =
+        subtotal + shipping + taxes - couponDiscount;
+        if(grandTotal < 0){
+            grandTotal = 0;
+        }
+        document.getElementById("totalItems").innerText =
+        totalItems;
+        document.getElementById("subtotal").innerText =
+        "$" + subtotal.toFixed(2);
+        document.getElementById("shipping").innerText =
+        "$" + shipping.toFixed(2);
+        document.getElementById("taxes").innerText =
+        "$" + taxes.toFixed(2);
+        document.getElementById("couponDiscount").innerText =
+        "$" + couponDiscount.toFixed(2);
+        document.getElementById("grandTotal").innerText =
+        "$" + grandTotal.toFixed(2);
+
+}
+
+
+function increaseQty(index){
+
+    let cart =
+    JSON.parse(localStorage.getItem("cart")) || [];
+
+    cart[index].quantity++;
+
+    localStorage.setItem("cart", JSON.stringify(cart));
+
+    loadCart();
+}
+
+
+function decreaseQty(index){
+
+    let cart =
+    JSON.parse(localStorage.getItem("cart")) || [];
+
+    if(cart[index].quantity > 1){
+
+        cart[index].quantity--;
+
+    }else{
+
+        cart.splice(index,1);
+    }
+
+    localStorage.setItem("cart", JSON.stringify(cart));
+
+    loadCart();
+}
+
+
+/* ================= CLEAR CART ================= */
+
+document.querySelector(".clear-cart")
+.addEventListener("click", function(e){
+
+    e.preventDefault();
+
+    localStorage.removeItem("cart");
+
+    loadCart();
+
+});
+
+
+loadCart();
+
+/* ================= PROCEED TO CHECKOUT ================= */
+
+function proceedToCheckout(){
+
+    let cart =
+    JSON.parse(localStorage.getItem("cart")) || [];
+
+    if(cart.length === 0){
+
+        alert("Your cart is empty");
+
+        return;
+    }
+
+    /* MOVE TO BILLING PAGE */
+
+    window.location.href = "billing.html";
+}
+
+</script>
+</body>
+</html>

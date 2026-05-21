@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Navbar Design</title>
+
+<!-- GOOGLE FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+<!-- FONT AWESOME -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+<link rel="stylesheet" href="index.css">
+<style>
+    /* ================= BLOG HEADER ================= */
+
+.blog-header{
+    text-align:center;
+    padding:40px 20px 70px;
+}
+
+.blog-header h2{
+    font-size:32px;
+    margin-bottom:40px;
+    font-weight: 600;
+}
+
+.blog-header p{
+    font-size:32px;
+    font-weight: 400;
+}
+
+.blog-header span{
+    color:#4CAF50;
+}
+
+/* ================= BLOG LAYOUT ================= */
+
+.blog-container{
+    max-width:1440px;
+    margin:auto;
+    padding:0 80px  40px;
+    display:flex;
+    justify-content:flex-start;
+    align-items:flex-start;
+    gap:70px;
+}
+
+/* ================= LEFT BLOGS ================= */
+
+.blog-left{
+    width:780px;
+}
+
+.blog-card{
+    margin-bottom:10px;
+}
+
+.blog-card img{
+    width:100%;
+    height:520px;
+    object-fit:cover;
+    border-radius:45px;
+}
+
+.blog-content{
+    margin-top:35px;
+    padding:0 20px;
+}
+
+.blog-content h3{
+    font-size:36px;
+    font-weight:400;
+    line-height:1.2;
+    margin-bottom:15px;
+}
+
+.blog-content p{
+    font-size:20px;
+    font-weight:400;
+    color:rgba(0,0,0,0.65);
+    margin-bottom: 50px;
+}
+
+/* ================= RIGHT SIDEBAR ================= */
+
+.blog-sidebar{
+    width:300px;
+    height: 470px;
+}
+
+/* SEARCH */
+
+.sidebar-title{
+    font-size:34px;
+    margin-bottom:10px;
+}
+
+.search-box{
+    position:relative;
+    margin-bottom:20px;
+}
+
+.search-box input{
+    width:100%;
+    height:58px;
+    border:1px solid #555;
+    border-radius:15px;
+    padding:0 60px 0 18px;
+    font-size:20px;
+    outline:none;
+    background:#fff;
+}
+
+.search-box i{
+    position:absolute;
+    right:18px;
+    top:50%;
+    transform:translateY(-50%);
+    font-size:22px;
+    color:#bdbdbd;
+}
+
+/* POPULAR CATEGORY */
+
+.category-title{
+    margin-top: 20px;
+    font-size:34px;
+    margin-bottom:15px;
+}
+
+.category-list{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+    margin-bottom:100px;
+}
+
+.category-item{
+    height:58px;
+    border:1px solid #555;
+    border-radius:15px;
+    background:#fff;
+    box-shadow:4px 4px 4px rgba(0,0,0,0.15);
+    display:flex;
+    align-items:center;
+    padding-left:20px;
+    font-size:22px;
+    color:#555;
+}
+
+/* ================= RECENT POST ================= */
+.recent-1{
+    width: 380px;
+    height: 210px;
+}
+
+.recent-2{
+    width: 345px;
+    height: 120px;
+}
+.recent-title{
+    font-size:32px;
+    margin-bottom:40px;
+}
+
+.recent-post{
+    display:flex;
+    gap:20px;
+    margin-bottom:45px;
+}
+
+.recent-post img{
+    width:100px;
+    height:100px;
+    border-radius:12px;
+    object-fit:cover;
+}
+
+.recent-content h4{
+    font-size:20px;
+    line-height:1.2;
+    letter-spacing: normal;
+    font-weight:400;
+    margin-bottom:10px;
+}
+
+.recent-content p{
+    font-size:20px;
+    color:rgba(0,0,0,0.6);
+}
+
+/* ================= SALE CARD ================= */
+
+.sale-card{
+    width: 285px;
+    height: 450px;
+    margin-top:60px;
+    text-align:center;
+}
+
+.sale-card img{
+    width:100%;
+    height:420px;
+    object-fit:cover;
+    border-radius:45px;
+}
+
+.sale-card p{
+    margin-top:20px;
+    font-size:24px;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+    
+    <!-- ================= HEADER ================= -->
+<header class="header">
+
+    <!-- TOP NAVBAR -->
+    <div class="top-navbar">
+
+        <!-- LOGO -->
+        <div class="logo">
+            <img src="images/logo.png" alt="Logo">
+        </div>
+
+        <!-- SEARCH BAR -->
+        <div class="search-wrapper">
+
+            <input type="text" placeholder="Search product category">
+
+            <div class="search-icon">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+
+        </div>
+
+        <!-- USER SECTION -->
+
+        <div class="user-section" id="userSection">
+            <a href="#" class="register-btn" id="openSignup"> 
+                Register
+            </a>
+        </div>
+
+    </div>  
+
+    <!-- MENU -->
+    <nav class="menu">
+
+        <a href="index.html">Home</a>
+
+        <a href="shopping.html">Shopping</a>
+
+        <a href="categories.html">Categories</a>
+
+        <a href="blog.html">Blogs</a>
+
+        <a href="contact.html">Contact us</a>
+
+        <a href="about.html">About us</a>
+
+    </nav>
+
+</header>
+
+<!-- ================= SIGNUP POPUP ================= -->
+
+<div class="popup" id="signupPopup">
+
+    <div class="popup-container">
+
+        <!-- IMAGE -->
+
+        <div class="popup-image">
+
+            <img src="images/signup.jpg" alt="">
+
+        </div>
+
+        <!-- FORM -->
+
+        <div class="popup-form">
+
+            <span class="close-popup"
+            id="closeSignup">
+
+                &times;
+
+            </span>
+
+            <h2>Sign Up</h2>
+
+            <!-- FULL NAME -->
+
+            <div class="input-box">
+
+                <label>Full Name</label>
+
+                <input type="text"
+                id="signupName">
+
+            </div>
+
+            <!-- EMAIL -->
+
+            <div class="input-box">
+
+                <label>Email</label>
+
+                <input type="email"
+                id="signupEmail">
+
+            </div>
+
+            <!-- PASSWORD -->
+
+            <div class="input-box">
+
+                <label>Password</label>
+
+                <input type="password"
+                id="signupPassword">
+
+            </div>
+
+            <!-- BUTTON -->
+
+            <button class="main-btn"
+            id="signupBtn">
+
+                Sign Up
+
+            </button>
+
+            <!-- LOGIN -->
+
+            <div class="bottom-text">
+
+                Already have an account ?
+
+                <a href="#"
+                id="openLogin">
+
+                    Log in
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= LOGIN POPUP ================= -->
+
+<div class="popup" id="loginPopup">
+
+    <div class="popup-container">
+
+        <!-- FORM -->
+
+        <div class="popup-form">
+
+            <span class="close-popup"
+            id="closeLogin">
+
+                &times;
+
+            </span>
+
+            <h2>Login</h2>
+
+            <!-- EMAIL -->
+
+            <div class="input-box">
+
+                <label>Email</label>
+
+                <input type="email"
+                id="loginEmail">
+
+            </div>
+
+            <!-- PASSWORD -->
+
+            <div class="input-box">
+
+                <label>Password</label>
+
+                <input type="password"
+                id="loginPassword">
+
+            </div>
+
+            <!-- BUTTON -->
+
+            <button class="main-btn"
+            id="loginBtn">
+
+                Login
+
+            </button>
+
+            <!-- CREATE ACCOUNT -->
+
+            <div class="bottom-text">
+
+                Don’t have an account ?
+
+                <a href="#"
+                id="backSignup">
+
+                    Create New Account
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- IMAGE -->
+
+        <div class="popup-image">
+
+            <img src="images/login.jpg" alt="">
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= BLOG HEADER ================= -->
+
+<section class="blog-header">
+
+    <h2>Our Blog</h2>
+
+    <p>
+        Our Latest <span>News & Blogs</span>
+    </p>
+
+</section>
+
+<!-- ================= BLOG SECTION ================= -->
+
+<section class="blog-container">
+
+    <!-- LEFT -->
+
+    <div class="blog-left">
+
+        <!-- BLOG 1 -->
+
+        <div class="blog-card">
+
+            <img src="https://images.pexels.com/photos/3962285/pexels-photo-3962285.jpeg" alt="">
+
+            <div class="blog-content">
+
+                <h3>
+                    Order Picking: Meaning, Methods &
+                    Best Choice for Your Grocery
+                </h3>
+
+                <p>June 20,2025</p>
+
+            </div>
+
+        </div>
+
+        <!-- BLOG 2 -->
+
+        <div class="blog-card">
+
+            <img src="images/blog.jpg" alt="">
+
+            <div class="blog-content">
+
+                <h3>
+                    What is Assortment Planning in Retail &  How to Optimize It?
+                </h3>
+
+                <p>May 12,2025</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- RIGHT SIDEBAR -->
+
+    <div class="blog-sidebar">
+
+        <!-- SEARCH -->
+
+        <h3 class="sidebar-title">Search</h3>
+
+        <div class="search-box">
+
+            <input type="text" placeholder="Search">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+        </div>
+
+        <!-- POPULAR CATEGORY -->
+
+        <h3 class="category-title">Popular Category</h3>
+
+        <div class="category-list">
+
+            <div class="category-item">
+                Shopping Tips
+            </div>
+
+            <div class="category-item">
+                Grocery
+            </div>
+
+            <div class="category-item">
+                Fruits & Vegetables
+            </div>
+
+            <div class="category-item">
+                Bakery Products
+            </div>
+
+        </div>
+
+        <!-- RECENT POST -->
+    <div class="recent-1">
+        <h3 class="recent-title">Recent Post</h3>
+
+        <div class="recent-post">
+
+            <img src="images/b1.jpg" alt="">
+
+            <div class="recent-content">
+
+                <h4>
+                    Why is Omnichannel Grocery Changing the Way Your Customers Shop
+                </h4>
+
+                <p>10 July 2024</p>
+
+            </div>
+
+        </div>
+    </div>
+    <div class="recent-2">
+        <div class="recent-post">
+
+            <img src="images/b2.jpg" alt="">
+
+            <div class="recent-content">
+
+                <h4>
+                    What is Distributed Order Management (DOM) &
+                    How Does It Work?
+                </h4>
+
+                <p>12 August 2023</p>
+
+            </div>
+
+        </div>
+    </div>
+    
+
+        <!-- SALE -->
+
+        <div class="sale-card">
+
+            <img src="images/b3.jpg" alt="">
+
+            <p>Sale upto 20%</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+ 
+
+
+<!-- ================= FOOTER SECTION ================= -->
+
+<footer class="footer-section">
+
+    <div class="footer-container">
+
+<div class="footer-brand">
+
+    <!-- SIDE IMAGE -->
+    <img src="images/login.jpg" alt=""
+    class="footer-side-image">
+
+    <!-- LOGO -->
+    <img src="images/logo.png" alt=""
+    class="footer-logo">
+
+    <!-- FOLLOW -->
+    <p class="follow-text">
+        Follow Us On :
+    </p>
+
+    <!-- SOCIAL -->
+    <div class="social-icons">
+
+        <a href="#">
+            <i class="fa-brands fa-facebook-f"></i>
+        </a>
+
+        <a href="#">
+            <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <a href="#">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+
+    </div>
+
+</div>
+        <!-- COMPANY -->
+
+        <div class="footer-links">
+
+            <h3>Company</h3>
+
+            <a href="#">About us</a>
+
+            <a href="#">Blog</a>
+
+            <a href="#">Contact us</a>
+
+            <a href="#">Career</a>
+
+        </div>
+
+        <!-- CUSTOMER SERVICE -->
+
+        <div class="footer-links">
+
+            <h3>Customer Service</h3>
+
+            <a href="#">My Account</a>
+
+            <a href="#">Track your order</a>
+
+            <a href="#">Return</a>
+
+            <a href="#">FAQ</a>
+
+        </div>
+
+        <!-- INFORMATION -->
+
+        <div class="footer-links">
+
+            <h3>Our Information</h3>
+
+            <a href="#">Privacy</a>
+
+            <a href="#">Terms & Conditions</a>
+
+            <a href="#">Return Policy</a>
+
+        </div>
+
+        <!-- CONTACT -->
+
+        <div class="footer-links">
+
+            <h3>Contact Info</h3>
+
+            <p>123-456-789</p>
+
+            <p>example@gmail.com</p>
+
+            <p>72, North Street</p>
+
+            <p>Mumbai-001</p>
+
+        </div>
+
+    </div>
+
+    <!-- BOTTOM -->
+
+    <div class="footer-bottom">
+
+        <p>© 2025 My Market. All rights reserved.</p>
+
+        <div class="footer-policy">
+
+            <a href="#">Terms & Conditions</a>
+
+            <span>|</span>
+
+            <a href="#">Privacy Policy</a>
+
+        </div>
+
+    </div>
+
+</footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

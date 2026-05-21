@@ -1,0 +1,967 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Navbar Design</title>
+
+<!-- GOOGLE FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+<!-- FONT AWESOME -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+<link rel="stylesheet" href="index.css">
+<link rel="stylesheet" href="style.css">
+
+<style>
+.invoice-top{
+
+    width:100%;
+
+    height:171px;
+
+    background:#4CAF50;
+
+    margin-top:40px;
+
+    display:flex;
+
+    justify-content:space-around;
+
+    align-items:center;
+
+    padding:0 40px;
+}
+
+/* ================= ITEM ================= */
+
+.invoice-top-item{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+}
+
+/* ================= LABEL ================= */
+
+.invoice-top-item h3{
+
+    font-size:24px;
+
+    font-weight:400;
+
+    color:rgba(0,0,0,0.78);
+}
+
+/* ================= VALUE ================= */
+
+.invoice-top-item p{
+
+    font-size:24px;
+
+    font-weight:400;
+
+    color:#000;
+}
+
+/* ================= BUTTON ================= */
+
+.invoice-download-btn{
+
+    width:273px;
+
+    height:63px;
+
+   background:#fff;
+
+    border:none;
+
+    border-radius:45px;
+
+    font-size:24px;
+
+    cursor:pointer;
+}
+
+/* ================= CONTAINER ================= */
+
+.invoice-container{
+
+    width:1180px;
+
+    margin:40px auto;
+}
+
+/* ================= PRODUCT LIST ================= */
+
+.invoice-products{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:16px;
+}
+
+/* ================= PRODUCT CARD ================= */
+
+.invoice-card{
+
+    width:1158px;
+
+    height:192px;
+
+    background:#fff;
+
+    border:1px solid #000;
+
+    display:grid;
+
+    grid-template-columns:
+    145px 1fr 250px 120px;
+
+    align-items:center;
+    overflow: hidden;
+}
+
+/* ================= IMAGE ================= */
+
+.invoice-card img{
+
+    width:145px;
+
+    height:192px;
+
+    object-fit:cover;
+
+    border-right:1px solid #000;
+}
+
+/* ================= NAME ================= */
+
+.invoice-name{
+
+    padding-left:60px;
+
+    font-size:24px;
+
+    font-weight:600;
+
+    text-shadow:
+    0px 5px 4px rgba(0,0,0,0.25);
+}
+
+/* ================= DATE ================= */
+
+.invoice-date{
+
+    font-size:24px;
+
+    font-weight:700;
+}
+
+/* ================= PRICE ================= */
+
+.invoice-price{
+
+    font-size:24px;
+
+    font-weight:700;
+}
+
+/* ================= SUMMARY ================= */
+
+.invoice-summary{
+
+    width:1177px;
+
+    margin:40px auto 0;
+}
+
+/* ================= ROW ================= */
+
+.summary-box{
+
+    width:100%;
+
+    height:100px;
+
+    background:#4CAF50;
+
+    border:1px solid #000;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 40px;
+
+    margin-bottom:35px;
+}
+
+/* ================= TEXT ================= */
+
+.summary-box p{
+
+    font-size:24px;
+}
+
+.summary-box span{
+
+    font-size:24px;
+
+    font-weight:700;
+}
+
+/* ================= TOTAL ================= */
+
+.total-box{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 50px;
+
+    margin-top:30px;
+}
+
+.total-box p{
+
+    font-size:28px;
+
+    font-weight:700;
+}
+
+.total-box span{
+
+    font-size:28px;
+
+    font-weight:700;
+}
+
+/* ================= BUTTON ================= */
+
+.download-btn{
+
+    width:320px;
+
+    height:60px;
+
+    background:#000;
+
+    border:none;
+
+    border-radius:12px;
+
+    color:#fff;
+
+    font-size:24px;
+
+    cursor:pointer;
+
+    display:block;
+
+    margin:60px auto 0;
+}
+
+.track-btn{
+
+    margin-top:20px;
+
+    width:210px;
+
+    height:50px;
+
+    background:#4CAF50;
+
+    border:none;
+
+    border-radius:12px;
+
+    color:#fff;
+
+    font-size:24px;
+
+    cursor:pointer;
+
+    display:block;
+
+    margin-left:auto;
+    
+}
+
+</style>
+</head>
+<body>
+<div class="container">
+    <!-- ================= HEADER ================= -->
+
+<header class="header">
+
+    <!-- TOP NAVBAR -->
+    <div class="top-navbar">
+
+        <!-- LOGO -->
+        <div class="logo">
+            <img src="images/logo.png" alt="Logo">
+        </div>
+
+        <!-- SEARCH BAR -->
+        <div class="search-wrapper">
+
+            <input type="text" placeholder="Search product category">
+
+            <div class="search-icon">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+
+        </div>
+
+        <!-- USER SECTION -->
+
+        <div class="user-section" id="userSection">
+            <a href="#" class="register-btn" id="openSignup"> 
+                Register
+            </a>
+        </div>
+
+    </div>  
+
+    <!-- MENU -->
+    <nav class="menu">
+
+        <a href="index.html">Home</a>
+
+        <a href="shopping.html">Shopping</a>
+
+        <a href="categories.html">Categories</a>
+
+        <a href="blog.html">Blogs</a>
+
+        <a href="contact.html">Contact us</a>
+
+        <a href="about.html">About us</a>
+
+    </nav>
+
+</header>
+
+<!-- ================= SIGNUP POPUP ================= -->
+
+<div class="popup" id="signupPopup">
+
+    <div class="popup-container">
+
+        <!-- IMAGE -->
+
+        <div class="popup-image">
+
+            <img src="images/signup.jpg" alt="">
+
+        </div>
+
+        <!-- FORM -->
+
+        <div class="popup-form">
+
+            <span class="close-popup"
+            id="closeSignup">
+
+                &times;
+
+            </span>
+
+            <h2>Sign Up</h2>
+
+            <!-- FULL NAME -->
+
+            <div class="input-box">
+
+                <label>Full Name</label>
+
+                <input type="text"
+                id="signupName">
+
+            </div>
+
+            <!-- EMAIL -->
+
+            <div class="input-box">
+
+                <label>Email</label>
+
+                <input type="email"
+                id="signupEmail">
+
+            </div>
+
+            <!-- PASSWORD -->
+
+            <div class="input-box">
+
+                <label>Password</label>
+
+                <input type="password"
+                id="signupPassword">
+
+            </div>
+
+            <!-- BUTTON -->
+
+            <button class="main-btn"
+            id="signupBtn">
+
+                Sign Up
+
+            </button>
+
+            <!-- LOGIN -->
+
+            <div class="bottom-text">
+
+                Already have an account ?
+
+                <a href="#"
+                id="openLogin">
+
+                    Log in
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= LOGIN POPUP ================= -->
+
+<div class="popup" id="loginPopup">
+
+    <div class="popup-container">
+
+        <!-- FORM -->
+
+        <div class="popup-form">
+
+            <span class="close-popup"
+            id="closeLogin">
+
+                &times;
+
+            </span>
+
+            <h2>Login</h2>
+
+            <!-- EMAIL -->
+
+            <div class="input-box">
+
+                <label>Email</label>
+
+                <input type="email"
+                id="loginEmail">
+
+            </div>
+
+            <!-- PASSWORD -->
+
+            <div class="input-box">
+
+                <label>Password</label>
+
+                <input type="password"
+                id="loginPassword">
+
+            </div>
+
+            <!-- BUTTON -->
+
+            <button class="main-btn"
+            id="loginBtn">
+
+                Login
+
+            </button>
+
+            <!-- CREATE ACCOUNT -->
+
+            <div class="bottom-text">
+
+                Don’t have an account ?
+
+                <a href="#"
+                id="backSignup">
+
+                    Create New Account
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- IMAGE -->
+
+        <div class="popup-image">
+
+            <img src="images/login.jpg" alt="">
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= INVOICE SECTION ================= -->
+<div class="invoice-top">
+
+    <!-- ORDER ID -->
+
+    <div class="invoice-top-item">
+
+        <h3>
+            Order ID
+        </h3>
+
+        <p id="invoiceOrderId">
+            #SJKD456FH
+        </p>
+
+    </div>
+
+    <!-- PAYMENT -->
+
+    <div class="invoice-top-item">
+
+        <h3>
+            Payment Method
+        </h3>
+
+        <p id="invoicePaymentMethod">
+            G-PAY
+        </p>
+
+    </div>
+
+    <!-- TRANSACTION -->
+
+    <div class="invoice-top-item">
+
+        <h3>
+            Transaction Id
+        </h3>
+
+        <p id="invoiceTransactionId">
+            TF59DHJK
+        </p>
+
+    </div>
+
+    <!-- DELIVERY -->
+
+    <div class="invoice-top-item">
+
+        <h3>
+            Estimate Delivery Date
+        </h3>
+
+        <p id="invoiceDeliveryDate">
+            28 June 2025
+        </p>
+
+    </div>
+
+    <!-- DOWNLOAD -->
+
+    <button class="invoice-download-btn"
+    onclick="downloadInvoice()">
+
+        Download Invoice
+
+    </button>
+
+</div>
+
+
+
+<div class="invoice-container">
+
+    <!-- ================= PRODUCTS ================= -->
+
+    <div class="invoice-products"
+    id="invoiceProducts">
+
+    </div>
+
+    <!-- ================= SUMMARY ================= -->
+
+    <div class="invoice-summary">
+
+        <!-- SHIPPING -->
+
+        <div class="summary-box">
+
+            <p>Shipping</p>
+
+            <span id="invoiceShipping">
+
+                $.0
+
+            </span>
+
+        </div>
+
+        <!-- TAX -->
+
+        <div class="summary-box">
+
+            <p>Taxes</p>
+
+            <span id="invoiceTaxes">
+
+                $.0
+
+            </span>
+
+        </div>
+
+        <!-- COUPON -->
+
+        <div class="summary-box">
+
+            <p>Coupon Discount</p>
+
+            <span id="invoiceCoupon">
+
+                $.0
+
+            </span>
+
+        </div>
+
+        <!-- TOTAL -->
+
+        <div class="total-box">
+
+            <p>Total</p>
+
+            <span id="invoiceTotal">
+
+                $.0
+
+            </span>
+
+        </div>
+
+    </div>
+
+    <!-- BUTTON -->
+
+    <button class="track-btn"
+    onclick="trackOrder()">
+
+        Track Order
+
+    </button>
+
+</div>
+
+<!-- ================= FOOTER SECTION ================= -->
+
+<footer class="footer-section">
+
+    <div class="footer-container">
+
+<div class="footer-brand">
+
+    <!-- SIDE IMAGE -->
+    <img src="images/login.jpg" alt=""
+    class="footer-side-image">
+
+    <!-- LOGO -->
+    <img src="images/logo.png" alt=""
+    class="footer-logo">
+
+    <!-- FOLLOW -->
+    <p class="follow-text">
+        Follow Us On :
+    </p>
+
+    <!-- SOCIAL -->
+    <div class="social-icons">
+
+        <a href="#">
+            <i class="fa-brands fa-facebook-f"></i>
+        </a>
+
+        <a href="#">
+            <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <a href="#">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+
+    </div>
+
+</div>
+        <!-- COMPANY -->
+
+        <div class="footer-links">
+
+            <h3>Company</h3>
+            <a href="#">About us</a>
+            <a href="#">Blog</a>
+            <a href="#">Contact us</a>
+            <a href="#">Career</a>
+
+        </div>
+
+        <!-- CUSTOMER SERVICE -->
+
+        <div class="footer-links">
+
+            <h3>Customer Service</h3>
+            <a href="#">My Account</a>
+            <a href="#">Track your order</a>
+            <a href="#">Return</a>
+            <a href="#">FAQ</a>
+
+        </div>
+
+        <!-- INFORMATION -->
+
+        <div class="footer-links">
+
+            <h3>Our Information</h3>
+            <a href="#">Privacy</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Return Policy</a>
+        </div>
+
+        <!-- CONTACT -->
+
+        <div class="footer-links">
+            <h3>Contact Info</h3>
+            <p>123-456-789</p>
+            <p>example@gmail.com</p>
+            <p>72, North Street</p>
+            <p>Mumbai-001</p>
+        </div>
+    </div>
+    <!-- BOTTOM -->
+    <div class="footer-bottom">
+        <p>© 2025 My Market. All rights reserved.</p>
+        <div class="footer-policy">
+            <a href="#">Terms & Conditions</a>
+            <span>|</span>
+            <a href="#">Privacy Policy</a>
+        </div>
+    </div>
+
+</footer>
+</div>
+<script src="script.js"></script>
+<script>
+    function loadInvoice(){
+
+    const invoiceProducts =
+    document.getElementById(
+    "invoiceProducts"
+    );
+
+    let cart =
+    JSON.parse(
+    localStorage.getItem("cart")
+    ) || [];
+
+    invoiceProducts.innerHTML = "";
+
+    let subtotal = 0;
+
+    cart.forEach((item)=>{
+
+        let quantity =
+        item.quantity || 1;
+
+        let price =
+        parseFloat(
+        item.price.replace(/[^0-9.]/g,'')
+        );
+
+        subtotal += price * quantity;
+
+        const today = new Date();
+
+        const date =
+        today.getDate() + " " +
+        today.toLocaleString(
+        'default',
+        {month:'long'}) + " " +
+        today.getFullYear();
+
+        invoiceProducts.innerHTML += `
+
+        <div class="invoice-card">
+
+            <!-- IMAGE -->
+
+            <img src="${item.image}">
+
+            <!-- NAME -->
+
+            <div class="invoice-name">
+
+                ${item.name}
+
+            </div>
+
+            <!-- DATE -->
+
+            <div class="invoice-date">
+
+                ${date}
+
+            </div>
+
+            <!-- PRICE -->
+
+            <div class="invoice-price">
+
+                ${item.price}
+
+            </div>
+
+        </div>
+
+        `;
+
+    });
+
+    /* SHIPPING */
+
+    let shipping = 50;
+
+    /* TAX */
+
+    let taxes = subtotal * 0.18;
+
+    /* COUPON */
+
+    let coupon = 100;
+
+    /* TOTAL */
+
+    let total =    subtotal + shipping + taxes - coupon;
+
+    if(total < 0){
+
+        total = 0;
+    }
+
+    /* UPDATE */
+
+    document.getElementById(
+    "invoiceShipping"
+    ).innerText =
+    "$" + shipping.toFixed(2);
+
+    document.getElementById(
+    "invoiceTaxes"
+    ).innerText =
+    "$" + taxes.toFixed(2);
+
+    document.getElementById(
+    "invoiceCoupon"
+    ).innerText =
+    "$" + coupon.toFixed(2);
+
+    document.getElementById(
+    "invoiceTotal"
+    ).innerText =
+    "$" + total.toFixed(2);
+
+}
+
+/* ================= DOWNLOAD ================= */
+
+function downloadInvoice(){
+
+    alert(
+    "Invoice downloaded successfully"
+    );
+
+}
+
+/* ================= START ================= */
+
+window.addEventListener("DOMContentLoaded",()=>{
+
+    loadInvoice();
+
+    loadInvoiceHeader();
+
+});
+
+/* ================= LOAD INVOICE HEADER ================= */
+
+function loadInvoiceHeader(){
+
+    const invoiceData =
+    JSON.parse(
+    localStorage.getItem("invoiceData")
+    );
+
+    /* CHECK */
+
+    if(!invoiceData){
+
+        return;
+    }
+
+    /* ================= UPDATE UI ================= */
+
+    document.getElementById(
+    "invoiceOrderId"
+    ).innerText =
+    invoiceData.orderId;
+
+    document.getElementById(
+    "invoicePaymentMethod"
+    ).innerText =
+    invoiceData.paymentMethod;
+
+    document.getElementById(
+    "invoiceTransactionId"
+    ).innerText =
+    invoiceData.transactionId;
+
+    document.getElementById(
+    "invoiceDeliveryDate"
+    ).innerText =
+    invoiceData.deliveryDate;
+
+}
+</script>
+<script>
+
+function trackOrder(){
+    window.location.href = "tracking.html";
+}
+
+</script>
+</body>
+</html>

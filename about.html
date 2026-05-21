@@ -1,0 +1,729 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Grocery Blog Page</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&family=Inclusive+Sans&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+    <link rel="stylesheet" href="index.css">
+    <style>
+        /* ================= MAIN CONTAINER ================= */
+
+.about-page{
+    width:100%;
+    padding:80px 100px;
+}
+
+/* ================= ABOUT SECTION ================= */
+
+.about-section{
+    max-width:1185px;
+    height: 550px;
+    margin:auto;
+    margin-bottom:40px;
+}
+
+.main-title{
+    text-align:center;
+    font-size:32px;
+    font-weight:600;
+    margin-bottom:50px;
+}
+
+.about-content{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:55px;
+    flex-wrap:wrap;
+}
+
+/* LEFT IMAGE */
+
+.about-image{
+    position:relative;
+    width:592px;
+    height:440px;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.about-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+/* PLAY BUTTON */
+
+.play-btn{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+
+    width:63px;
+    height:63px;
+    background:#F51F1F;
+    border-radius:50%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    cursor:pointer;
+}
+
+.play-btn::before{
+    content:"";
+    width:0;
+    height:0;
+    border-top:12px solid transparent;
+    border-bottom:12px solid transparent;
+    border-left:18px solid #ffffff;
+    margin-left:5px;
+}
+
+/* RIGHT CONTENT */
+
+.about-text{
+    flex:1;
+    min-width:320px;
+}
+
+.small-heading{
+    font-size:24px;
+    font-weight:400;
+    margin-bottom:20px;
+}
+
+.heading{
+    font-size:32px;
+    font-weight:400;
+    line-height:1.2;
+}
+
+.green-heading{
+    font-size:36px;
+    font-weight:600;
+    line-height:1.2;
+    color:#078F20;
+    margin-top:8px;
+    margin-bottom:25px;
+}
+
+.description{
+    max-width:536px;
+
+    font-size:20px;
+    line-height:32px;
+    color:rgba(0,0,0,0.75);
+}
+
+/* ================= FOUNDER SECTION ================= */
+
+.founder-section{
+    max-width:1137px;
+    margin-left:auto;
+    margin-right: -100px;
+    margin-bottom: 120px;
+}
+
+.founder-content{
+    text-align:center;
+    margin-bottom:45px;
+}
+
+.founder-name{
+    font-size:32px;
+    font-weight:600;
+    margin-bottom:15px;
+}
+
+.founder-role{
+    font-size:24px;
+    font-weight:400;
+    color:rgba(30,30,30,0.83);
+}
+
+.founder-image{
+    width:100%;
+    height:554px;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.founder-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+/* ================= TEAM SECTION ================= */
+
+.team-section{
+    max-width:1259px;
+    margin:auto;
+}
+
+/* TEAM HEADER */
+
+.team-header{
+    text-align:center;
+    margin-bottom:70px;
+}
+
+.team-small{
+    font-size:24px;
+    font-weight:600;
+    margin-bottom:25px;
+}
+
+.team-heading{
+    font-size:32px;
+    font-weight:400;
+    line-height:44px;
+}
+
+.team-green{
+    font-size:32px;
+    font-weight:700;
+    line-height:44px;
+    color:#078F20;
+    margin-top:12px;
+}
+
+/* TEAM CARDS */
+
+.team-cards{
+    display:flex;
+    flex-direction:row;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:20px;
+    flex-wrap:nowrap;
+}
+
+.team-card{
+    width:371px;
+    height: 495px;
+    text-align:center;
+}
+
+.team-card img{
+    width:100%;
+    height:399px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.team-name{
+    font-size:24px;
+    font-weight:400;
+    margin-top:28px;
+}
+
+.team-role{
+    font-size:20px;
+    font-weight:600;
+    color:rgba(0,0,0,0.76);
+    margin-top:10px;
+}
+
+    </style>
+    </head>
+
+    <body>
+
+    <div class="container">
+        
+        <!-- ================= HEADER ================= -->
+    <header class="header">
+
+        <!-- TOP NAVBAR -->
+        <div class="top-navbar">
+
+            <!-- LOGO -->
+            <div class="logo">
+                <img src="images/logo.png" alt="Logo">
+            </div>
+
+            <!-- SEARCH BAR -->
+            <div class="search-wrapper">
+
+                <input type="text" placeholder="Search product category">
+
+                <div class="search-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+
+            </div>
+
+            <!-- USER SECTION -->
+
+            <div class="user-section" id="userSection">
+                <a href="#" class="register-btn" id="openSignup"> 
+                    Register
+                </a>
+            </div>
+
+        </div>  
+
+        <!-- MENU -->
+        <nav class="menu">
+
+            <a href="index.html">Home</a>
+
+            <a href="shopping.html">Shopping</a>
+
+            <a href="categories.html">Categories</a>
+
+            <a href="blog.html">Blogs</a>
+
+            <a href="contact.html">Contact us</a>
+
+            <a href="about.html">About us</a>
+
+        </nav>
+
+    </header>
+
+    <!-- ================= SIGNUP POPUP ================= -->
+
+    <div class="popup" id="signupPopup">
+
+        <div class="popup-container">
+
+            <!-- IMAGE -->
+
+            <div class="popup-image">
+
+                <img src="images/signup.jpg" alt="">
+
+            </div>
+
+            <!-- FORM -->
+
+            <div class="popup-form">
+
+                <span class="close-popup"
+                id="closeSignup">
+
+                    &times;
+
+                </span>
+
+                <h2>Sign Up</h2>
+
+                <!-- FULL NAME -->
+
+                <div class="input-box">
+
+                    <label>Full Name</label>
+
+                    <input type="text"
+                    id="signupName">
+
+                </div>
+
+                <!-- EMAIL -->
+
+                <div class="input-box">
+
+                    <label>Email</label>
+
+                    <input type="email"
+                    id="signupEmail">
+
+                </div>
+
+                <!-- PASSWORD -->
+
+                <div class="input-box">
+
+                    <label>Password</label>
+
+                    <input type="password"
+                    id="signupPassword">
+
+                </div>
+
+                <!-- BUTTON -->
+
+                <button class="main-btn"
+                id="signupBtn">
+
+                    Sign Up
+
+                </button>
+
+                <!-- LOGIN -->
+
+                <div class="bottom-text">
+
+                    Already have an account ?
+
+                    <a href="#"
+                    id="openLogin">
+
+                        Log in
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ================= LOGIN POPUP ================= -->
+
+    <div class="popup" id="loginPopup">
+
+        <div class="popup-container">
+
+            <!-- FORM -->
+
+            <div class="popup-form">
+
+                <span class="close-popup"
+                id="closeLogin">
+
+                    &times;
+
+                </span>
+
+                <h2>Login</h2>
+
+                <!-- EMAIL -->
+
+                <div class="input-box">
+
+                    <label>Email</label>
+
+                    <input type="email"
+                    id="loginEmail">
+
+                </div>
+
+                <!-- PASSWORD -->
+
+                <div class="input-box">
+
+                    <label>Password</label>
+
+                    <input type="password"
+                    id="loginPassword">
+
+                </div>
+
+                <!-- BUTTON -->
+
+                <button class="main-btn"
+                id="loginBtn">
+
+                    Login
+
+                </button>
+
+                <!-- CREATE ACCOUNT -->
+
+                <div class="bottom-text">
+
+                    Don’t have an account ?
+
+                    <a href="#"
+                    id="backSignup">
+
+                        Create New Account
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- IMAGE -->
+
+            <div class="popup-image">
+                <img src="images/login.jpg" alt="">
+            </div>
+        </div>
+    </div>
+
+    <div class="about-page">
+
+    <!-- ================= ABOUT SECTION ================= -->
+
+    <section class="about-section">
+
+        <h2 class="main-title">About Us</h2>
+
+        <div class="about-content">
+
+            <!-- LEFT IMAGE -->
+
+            <div class="about-image">
+
+                <img src="https://images.pexels.com/photos/3962285/pexels-photo-3962285.jpeg" alt="About Us">
+
+                <div class="play-btn"></div>
+
+            </div>
+
+            <!-- RIGHT CONTENT -->
+
+            <div class="about-text">
+
+                <h4 class="small-heading">About us</h4>
+
+                <h2 class="heading">
+                    Your Trusted Partner in
+                </h2>
+
+                <h1 class="green-heading">
+                    Fresh Grocery Delivery
+                </h1>
+
+                <p class="description">
+                    A grocery store is a retail store that primarily sells a general line of food, such as fruits, vegetables, meat, poultry, canned and frozen foods. Synonyms for grocery stores include supermarkets and food stores.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FOUNDER SECTION ================= -->
+
+    <section class="founder-section">
+
+        <div class="founder-content">
+
+            <h2 class="founder-name">
+                Jenny Alexa
+            </h2>
+
+            <p class="founder-role">
+                Our Founder
+            </p>
+
+        </div>
+
+        <div class="founder-image">
+
+            <img src="images/about1.jpg" alt="Founder">
+
+        </div>
+
+    </section>
+
+    <!-- ================= TEAM SECTION ================= -->
+
+    <section class="team-section">
+
+        <div class="team-header">
+
+            <h4 class="team-small">
+                Our team
+            </h4>
+
+            <h2 class="team-heading">
+                Meet The Passionate
+            </h2>
+
+            <h2 class="team-green">
+                Team Behind Our Success
+            </h2>
+
+        </div>
+
+        <div class="team-cards">
+
+            <!-- CARD 1 -->
+
+            <div class="team-card">
+
+                <img src="images/about2.jpg" alt="CEO">
+
+                <h3 class="team-name">
+                    Bessi Cooper
+                </h3>
+
+                <p class="team-role">
+                    CEO
+                </p>
+
+            </div>
+
+            <!-- CARD 2 -->
+
+            <div class="team-card">
+
+                <img src="images/about3.jpg" alt="Manager">
+
+                <h3 class="team-name">
+                    Jane Cooper
+                </h3>
+
+                <p class="team-role">
+                    General Manager
+                </p>
+
+            </div>
+
+            <!-- CARD 3 -->
+
+            <div class="team-card">
+
+                <img src="images/about4.jpg" alt="Sales Executive">
+
+                <h3 class="team-name">
+                    Robert Axe
+                </h3>
+
+                <p class="team-role">
+                    Sales Executive
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</div>
+
+<!-- ================= FOOTER SECTION ================= -->
+
+    <footer class="footer-section">
+
+        <div class="footer-container">
+
+    <div class="footer-brand">
+
+        <!-- SIDE IMAGE -->
+        <img src="images/login.jpg" alt=""
+        class="footer-side-image">
+
+        <!-- LOGO -->
+        <img src="images/logo.png" alt=""
+        class="footer-logo">
+
+        <!-- FOLLOW -->
+        <p class="follow-text">
+            Follow Us On :
+        </p>
+
+        <!-- SOCIAL -->
+        <div class="social-icons">
+
+            <a href="#">
+                <i class="fa-brands fa-facebook-f"></i>
+            </a>
+
+            <a href="#">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="#">
+                <i class="fa-brands fa-whatsapp"></i>
+            </a>
+
+        </div>
+
+    </div>
+            <!-- COMPANY -->
+
+            <div class="footer-links">
+
+                <h3>Company</h3>
+
+                <a href="#">About us</a>
+
+                <a href="#">Blog</a>
+
+                <a href="#">Contact us</a>
+
+                <a href="#">Career</a>
+
+            </div>
+
+            <!-- CUSTOMER SERVICE -->
+
+            <div class="footer-links">
+
+                <h3>Customer Service</h3>
+
+                <a href="#">My Account</a>
+
+                <a href="#">Track your order</a>
+
+                <a href="#">Return</a>
+
+                <a href="#">FAQ</a>
+
+            </div>
+
+            <!-- INFORMATION -->
+
+            <div class="footer-links">
+
+                <h3>Our Information</h3>
+
+                <a href="#">Privacy</a>
+
+                <a href="#">Terms & Conditions</a>
+
+                <a href="#">Return Policy</a>
+
+            </div>
+
+            <!-- CONTACT -->
+
+            <div class="footer-links">
+
+                <h3>Contact Info</h3>
+
+                <p>123-456-789</p>
+
+                <p>example@gmail.com</p>
+
+                <p>72, North Street</p>
+
+                <p>Mumbai-001</p>
+
+            </div>
+
+        </div>
+
+        <!-- BOTTOM -->
+
+        <div class="footer-bottom">
+
+            <p>© 2025 My Market. All rights reserved.</p>
+
+            <div class="footer-policy">
+
+                <a href="#">Terms & Conditions</a>
+
+                <span>|</span>
+
+                <a href="#">Privacy Policy</a>
+
+            </div>
+
+        </div>
+
+    </footer>
+    </div>
+    <script src="script.js"></script>
+    </body>
+    </html>

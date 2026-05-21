@@ -1,0 +1,1318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Navbar Design</title>
+
+<!-- GOOGLE FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+<!-- FONT AWESOME -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+<link rel="stylesheet" href="index.css">
+<link rel="stylesheet" href="style.css">
+<style>
+    /* ================= STEP BAR ================= */
+
+.checkout-steps{
+
+    width:846px;
+    height:109px;
+
+    margin:40px auto;
+
+    background:#4CAF50;
+
+    border-radius:10px;
+
+    display:flex;
+
+    justify-content:space-around;
+
+    align-items:center;
+
+    padding:0 40px;
+}
+
+/* ================= EACH STEP ================= */
+
+.step{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+/* ================= CIRCLE OUTER ================= */
+
+.step-circle{
+
+    width:22px;
+    height:20px;
+
+    background:#fff;
+
+    border-radius:10px;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+}
+
+/* ================= INNER DOT ================= */
+
+.step-circle::before{
+
+    content:"";
+
+    width:10px;
+    height:10px;
+
+    border-radius:50%;
+
+    background:#D9D9D9;
+}
+
+/* ================= ACTIVE STEP ================= */
+
+.step.active .step-circle::before{
+    background:#4CAF50;
+}
+
+/* ================= TEXT ================= */
+
+.step p{
+
+    font-size:20px;
+    font-weight:400;
+
+    color:#fff;
+}
+
+/* ================= SUMMARY BOX ================= */
+.summary-box{
+
+    width:432px;
+
+    background:#fff;
+
+    border:1px solid #000;
+
+    border-radius:10px;
+
+    padding:30px;
+
+    box-shadow:
+    0 4px 4px rgba(0,0,0,0.25),
+    0 4px 4px rgba(0,0,0,0.25);
+}
+
+/* ================= TITLE ================= */
+
+.summary-title{
+
+    font-size:24px;
+
+    font-weight:600;
+
+    margin-bottom:25px;
+}
+
+/* ================= LINE ================= */
+
+.summary-line{
+
+    width:100%;
+
+    height:1px;
+
+    background:rgba(0,0,0,0.2);
+
+    margin-bottom:25px;
+}
+
+/* ================= ITEMS ================= */
+
+.items-text{
+
+    font-size:20px;
+
+    margin-bottom:15px;
+}
+
+/* ================= ROW ================= */
+
+.summary-row{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:20px;
+}
+
+.summary-row p{
+
+    font-size:24px;
+}
+
+.summary-row span{
+
+    font-size:24px;
+
+    font-weight:700;
+}
+
+/* ================= TOTAL LINE ================= */
+
+.total-line{
+
+    width:100%;
+
+    height:1px;
+
+    background:rgba(0,0,0,0.5);
+
+    margin:30px 0 20px;
+}
+
+/* ================= BUTTON ================= */
+
+.payment-btn{
+
+    width:269px;
+
+    height:44px;
+
+    background:#000;
+
+    border:none;
+
+    border-radius:10px;
+
+    color:#fff;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+    display:block;
+
+    margin:25px auto 0;
+}
+
+/* ================= MAIN CONTAINER ================= */
+
+.checkout-container{
+
+    width:1400px;
+
+    margin:auto;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:flex-start;
+
+    gap:40px;
+}
+
+/* ================= LEFT SECTION ================== */
+
+.billing-section{
+
+    width:893px;
+
+    background:#4CAF50;
+
+    border-radius:50px;
+
+    padding:50px 40px;
+
+    box-shadow:
+    3px 4px 4px rgba(0,0,0,0.25);
+}
+
+/* ================= TITLE ================= */
+
+.billing-title{
+
+    font-size:32px;
+
+    margin-bottom:40px;
+
+    color:#000;
+}
+
+/* ================= FORM ROW ================= */
+
+.form-row{
+
+    display:flex;
+
+    gap:40px;
+
+    margin-bottom:30px;
+}
+
+/* ================= FORM GROUP ================= */
+
+.form-group{
+
+    width:100%;
+}
+
+/* ================= LABEL ================= */
+
+.form-group label{
+
+    display:block;
+
+    font-size:24px;
+
+    margin-bottom:12px;
+
+    color:#000;
+}
+
+/* ================= INPUT ================= */
+
+.form-group input,
+.form-group select{
+
+    width:100%;
+
+    height:70px;
+
+    border:none;
+
+    border-radius:10px;
+
+    padding:0 25px;
+
+    font-size:20px;
+
+    outline:none;
+
+    background:#fff;
+}
+
+/* ================= ADDRESS OPTIONS ================= */
+
+.address-options{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    gap:30px;
+
+    margin-top:40px;
+}
+
+/* ================= ADDRESS CARD ================= */
+
+.address-card{
+
+    width:380px;
+
+    height:80px;
+
+    background:#fff;
+
+    border:1px solid #000;
+
+    border-radius:100px;
+
+    box-shadow:
+    3px 4px 4px rgba(0,0,0,0.25);
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+    padding:0 30px;
+
+    cursor:pointer;
+}
+
+/* ================= RADIO ================= */
+
+.custom-radio{
+
+    width:38px;
+    height:38px;
+
+    border:1px solid #000;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+}
+
+.custom-radio::before{
+
+    content:"";
+
+    width:18px;
+    height:18px;
+
+    border:1px solid #000;
+
+    border-radius:50%;
+
+    background:#fff;
+}
+
+/* ================= ACTIVE ================= */
+
+.address-card.active .custom-radio::before{
+
+    background:#4CAF50;
+}
+
+/* ================= ADDRESS TEXT ================= */
+
+.address-card p{
+
+    font-size:20px;
+
+    color:#000;
+}
+
+/* ================= RIGHT SECTION ================= */
+
+.summary-box{
+
+    width:432px;
+
+    background:#fff;
+
+    border:1px solid #000;
+
+    border-radius:10px;
+
+    padding:30px;
+
+    box-shadow:
+    0 4px 4px rgba(0,0,0,0.25),
+    0 4px 4px rgba(0,0,0,0.25);
+}
+
+/* ================= TITLE ================= */
+
+.summary-title{
+
+    font-size:24px;
+
+    font-weight:600;
+
+    margin-bottom:25px;
+}
+
+/* ================= LINE ================= */
+
+.summary-line{
+
+    width:100%;
+
+    height:1px;
+
+    background:rgba(0,0,0,0.2);
+
+    margin-bottom:25px;
+}
+
+/* ================= ITEMS ================= */
+
+.items-text{
+
+    font-size:20px;
+
+    margin-bottom:15px;
+}
+
+/* ================= ROW ================= */
+
+.summary-row{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:20px;
+}
+
+.summary-row p{
+
+    font-size:24px;
+}
+
+.summary-row span{
+
+    font-size:24px;
+
+    font-weight:700;
+}
+
+/* ================= TOTAL LINE ================= */
+
+.total-line{
+
+    width:100%;
+
+    height:1px;
+
+    background:rgba(0,0,0,0.5);
+
+    margin:30px 0 20px;
+}
+
+/* ================= BUTTON ================= */
+
+.payment-btn{
+
+    width:269px;
+
+    height:44px;
+
+    background:#000;
+
+    border:none;
+
+    border-radius:10px;
+
+    color:#fff;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+    display:block;
+
+    margin:25px auto 0;
+}
+</style>
+</head>
+<body>
+<div class="container">
+    <!-- ================= HEADER ================= -->
+
+<header class="header">
+
+    <!-- TOP NAVBAR -->
+    <div class="top-navbar">
+
+        <!-- LOGO -->
+        <div class="logo">
+            <img src="images/logo.png" alt="Logo">
+        </div>
+
+        <!-- SEARCH BAR -->
+        <div class="search-wrapper">
+
+            <input type="text" placeholder="Search product category">
+
+            <div class="search-icon">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+
+        </div>
+
+        <!-- USER SECTION -->
+
+        <div class="user-section" id="userSection">
+            <a href="#" class="register-btn" id="openSignup"> 
+                Register
+            </a>
+        </div>
+
+    </div>  
+
+    <!-- MENU -->
+    <nav class="menu">
+
+        <a href="index.html">Home</a>
+
+        <a href="shopping.html">Shopping</a>
+
+        <a href="categories.html">Categories</a>
+
+        <a href="blog.html">Blogs</a>
+
+        <a href="contact.html">Contact us</a>
+
+        <a href="about.html">About us</a>
+
+    </nav>
+
+</header>
+
+<!-- ================= SIGNUP POPUP ================= -->
+
+<div class="popup" id="signupPopup">
+
+    <div class="popup-container">
+
+        <!-- IMAGE -->
+
+        <div class="popup-image">
+
+            <img src="images/signup.jpg" alt="">
+
+        </div>
+
+        <!-- FORM -->
+
+        <div class="popup-form">
+
+            <span class="close-popup"
+            id="closeSignup">
+
+                &times;
+
+            </span>
+
+            <h2>Sign Up</h2>
+
+            <!-- FULL NAME -->
+
+            <div class="input-box">
+
+                <label>Full Name</label>
+
+                <input type="text"
+                id="signupName">
+
+            </div>
+
+            <!-- EMAIL -->
+
+            <div class="input-box">
+
+                <label>Email</label>
+
+                <input type="email"
+                id="signupEmail">
+
+            </div>
+
+            <!-- PASSWORD -->
+
+            <div class="input-box">
+
+                <label>Password</label>
+
+                <input type="password"
+                id="signupPassword">
+
+            </div>
+
+            <!-- BUTTON -->
+
+            <button class="main-btn"
+            id="signupBtn">
+
+                Sign Up
+
+            </button>
+
+            <!-- LOGIN -->
+
+            <div class="bottom-text">
+
+                Already have an account ?
+
+                <a href="#"
+                id="openLogin">
+
+                    Log in
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= LOGIN POPUP ================= -->
+
+<div class="popup" id="loginPopup">
+
+    <div class="popup-container">
+
+        <!-- FORM -->
+
+        <div class="popup-form">
+
+            <span class="close-popup"
+            id="closeLogin">
+
+                &times;
+
+            </span>
+
+            <h2>Login</h2>
+
+            <!-- EMAIL -->
+
+            <div class="input-box">
+
+                <label>Email</label>
+
+                <input type="email"
+                id="loginEmail">
+
+            </div>
+
+            <!-- PASSWORD -->
+
+            <div class="input-box">
+
+                <label>Password</label>
+
+                <input type="password"
+                id="loginPassword">
+
+            </div>
+
+            <!-- BUTTON -->
+
+            <button class="main-btn"
+            id="loginBtn">
+
+                Login
+
+            </button>
+
+            <!-- CREATE ACCOUNT -->
+
+            <div class="bottom-text">
+
+                Don’t have an account ?
+
+                <a href="#"
+                id="backSignup">
+
+                    Create New Account
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- IMAGE -->
+
+        <div class="popup-image">
+
+            <img src="images/login.jpg" alt="">
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= BILLING CONTENT SECTION ================= -->
+
+<div class="checkout-steps">
+
+    <!-- STEP 1 -->
+
+    <div class="step">
+
+        <div class="step-circle"></div>
+
+        <p>Product card</p>
+
+    </div>
+
+    <!-- STEP 2 ACTIVE -->
+
+    <div class="step active">
+
+        <div class="step-circle"></div>
+
+        <p>Check out page</p>
+
+    </div>
+
+    <!-- STEP 3 -->
+
+    <div class="step">
+
+        <div class="step-circle"></div>
+
+        <p>Payment page</p>
+
+    </div>
+
+</div>
+
+
+<div class="checkout-container">
+
+    <!-- ================= LEFT SIDE ===================== -->
+    <div class="billing-section">
+
+        <h2 class="billing-title">
+            Billing Details
+        </h2>
+
+        <!-- FIRST + LAST -->
+
+        <div class="form-row">
+
+            <div class="form-group">
+
+                <label>First Name*</label>
+
+                <input type="text"
+                placeholder="Ex. John">
+
+            </div>
+
+            <div class="form-group">
+
+                <label>Last Name*</label>
+
+                <input type="text"
+                placeholder="Ex. Doe">
+
+            </div>
+
+        </div>
+
+        <!-- COUNTRY -->
+
+        <div class="form-row">
+
+            <div class="form-group">
+
+                <label>Country*</label>
+
+                <select>
+
+                    <option>Select Country</option>
+
+                    <option>India</option>
+
+                    <option>USA</option>
+
+                    <option>Canada</option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+        <!-- ADDRESS -->
+
+        <div class="form-row">
+
+            <div class="form-group">
+
+                <label>Street Address*</label>
+
+                <input type="text"
+                placeholder="Enter Street Address">
+
+            </div>
+
+        </div>
+
+        <!-- CITY -->
+
+        <div class="form-row">
+
+            <div class="form-group">
+
+                <label>City*</label>
+
+                <select>
+
+                    <option>Select City</option>
+
+                    <option>Chennai</option>
+
+                    <option>Mumbai</option>
+
+                    <option>Delhi</option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+        <!-- STATE -->
+
+        <div class="form-row">
+
+            <div class="form-group">
+
+                <label>State*</label>
+
+                <select>
+
+                    <option>Select State</option>
+
+                    <option>Tamil Nadu</option>
+
+                    <option>Kerala</option>
+
+                    <option>Karnataka</option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+        <!-- ZIP -->
+
+        <div class="form-row">
+
+            <div class="form-group">
+
+                <label>Zip Code*</label>
+
+                <input type="text"
+                placeholder="Select Zipcode">
+
+            </div>
+
+        </div>
+
+        <!-- PHONE -->
+
+        <div class="form-row">
+
+            <div class="form-group">
+
+                <label>Phone*</label>
+
+                <input type="text"
+                placeholder="Enter Phone number">
+
+            </div>
+
+        </div>
+
+        <!-- EMAIL -->
+
+        <div class="form-row">
+
+            <div class="form-group">
+
+                <label>E-Mail*</label>
+
+                <input type="email"
+                placeholder="Enter E-mail Id">
+
+            </div>
+
+        </div>
+
+        <!-- DELIVERY -->
+
+        <div class="form-group">
+
+            <label>Delivery Address</label>
+
+        </div>
+
+        <!-- OPTIONS -->
+
+        <div class="address-options">
+
+            <div class="address-card">
+
+                <div class="custom-radio"></div>
+
+                <p>
+                    Use a different billing address
+                </p>
+
+            </div>
+
+            <div class="address-card active">
+
+                <div class="custom-radio"></div>
+
+                <p>
+                    Same as shipping address
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ================= RIGHT SIDE ==================== -->
+    
+    <div class="summary-box">
+
+        <h2 class="summary-title">
+            Order Summary
+        </h2>
+
+        <div class="summary-line"></div>
+
+        <!-- ITEMS -->
+
+        <p class="items-text">
+
+            Items :
+            
+            <span id="itemsCount">0</span>
+
+        </p>
+
+        <!-- SUBTOTAL -->
+
+        <div class="summary-row">
+
+            <p>Subtotal</p>
+
+            <span id="subtotal">
+                $.0
+            </span>
+
+        </div>
+
+        <!-- SHIPPING -->
+
+        <div class="summary-row">
+
+            <p>Shipping</p>
+
+            <span id="shipping">
+                Rs.0
+            </span>
+
+        </div>
+
+        <!-- TAX -->
+
+        <div class="summary-row">
+
+            <p>Taxes</p>
+
+            <span id="taxes">
+                Rs.0
+            </span>
+
+        </div>
+
+        <!-- COUPON -->
+
+        <div class="summary-row">
+
+            <p>Coupon Discount</p>
+
+            <span id="coupon">
+                $.0
+            </span>
+
+        </div>
+
+        <div class="total-line"></div>
+
+        <!-- TOTAL -->
+
+        <div class="summary-row">
+
+            <p><b>Total</b></p>
+
+            <span id="total">
+                $.0
+            </span>
+
+        </div>
+
+        <!-- BUTTON -->
+
+        <button class="payment-btn"
+        onclick="goToPayment()">
+
+            Proceed to Payment
+
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ================= FOOTER SECTION ================= -->
+
+<footer class="footer-section">
+
+    <div class="footer-container">
+
+<div class="footer-brand">
+
+    <!-- SIDE IMAGE -->
+    <img src="images/login.jpg" alt=""
+    class="footer-side-image">
+
+    <!-- LOGO -->
+    <img src="images/logo.png" alt=""
+    class="footer-logo">
+
+    <!-- FOLLOW -->
+    <p class="follow-text">
+        Follow Us On :
+    </p>
+
+    <!-- SOCIAL -->
+    <div class="social-icons">
+
+        <a href="#">
+            <i class="fa-brands fa-facebook-f"></i>
+        </a>
+
+        <a href="#">
+            <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <a href="#">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+
+    </div>
+
+</div>
+        <!-- COMPANY -->
+
+        <div class="footer-links">
+
+            <h3>Company</h3>
+
+            <a href="#">About us</a>
+
+            <a href="#">Blog</a>
+
+            <a href="#">Contact us</a>
+
+            <a href="#">Career</a>
+
+        </div>
+
+        <!-- CUSTOMER SERVICE -->
+
+        <div class="footer-links">
+
+            <h3>Customer Service</h3>
+
+            <a href="#">My Account</a>
+
+            <a href="#">Track your order</a>
+
+            <a href="#">Return</a>
+
+            <a href="#">FAQ</a>
+
+        </div>
+
+        <!-- INFORMATION -->
+
+        <div class="footer-links">
+
+            <h3>Our Information</h3>
+
+            <a href="#">Privacy</a>
+
+            <a href="#">Terms & Conditions</a>
+
+            <a href="#">Return Policy</a>
+
+        </div>
+
+        <!-- CONTACT -->
+
+        <div class="footer-links">
+
+            <h3>Contact Info</h3>
+
+            <p>123-456-789</p>
+
+            <p>example@gmail.com</p>
+
+            <p>72, North Street</p>
+
+            <p>Mumbai-001</p>
+
+        </div>
+
+    </div>
+
+    <!-- BOTTOM -->
+
+    <div class="footer-bottom">
+
+        <p>© 2025 My Market. All rights reserved.</p>
+
+        <div class="footer-policy">
+
+            <a href="#">Terms & Conditions</a>
+
+            <span>|</span>
+
+            <a href="#">Privacy Policy</a>
+
+        </div>
+
+    </div>
+
+</footer>
+</div>
+<script src="script.js"></script>
+<script>
+
+/* ================= ORDER SUMMARY ================= */
+function loadOrderSummary(){
+
+    let cart =
+    JSON.parse(localStorage.getItem("cart")) || [];
+
+    let subtotal = 0;
+
+    let totalItems = 0;
+
+    cart.forEach((item)=>{
+
+        let price =
+        parseFloat(
+            item.price.replace(/[^0-9.]/g,'')
+        );
+
+        let quantity = item.quantity || 1;
+
+        subtotal += price * quantity;
+
+        totalItems += quantity;
+
+    });
+
+    /* SHIPPING */
+
+    let shipping = 0;
+
+    /* TAX */
+
+    let tax = 0;
+
+    /* COUPON */
+
+    let coupon = 100;
+
+    /* TOTAL */
+
+    let total =
+    subtotal + shipping + tax - coupon;
+
+    if(total < 0){
+
+        total = 0;
+    }
+
+    /* UPDATE HTML */
+
+    document.getElementById("itemsCount")
+    .innerText = totalItems;
+
+    document.getElementById("subtotal")
+    .innerText = "$" + subtotal.toFixed(2);
+
+    document.getElementById("shipping")
+    .innerText = "Rs." + shipping.toFixed(2);
+
+    document.getElementById("taxes")
+    .innerText = "Rs." + tax.toFixed(2);
+
+    document.getElementById("coupon")
+    .innerText = "$" + coupon.toFixed(2);
+
+    document.getElementById("total")
+    .innerText = "$" + total.toFixed(2);
+
+}
+
+/* ================= PAYMENT PAGE ================== */
+
+function goToPayment(){
+
+    let cart =
+    JSON.parse(localStorage.getItem("cart")) || [];
+
+    if(cart.length === 0){
+
+        alert("Your cart is empty");
+
+        return;
+    }
+
+    alert("Proceeding to payment");
+
+    window.location.href = "payment.html";
+}
+
+/* ================= ADDRESS OPTION ================ */
+
+function initializeAddressOptions(){
+
+    const addressCards =
+    document.querySelectorAll(".address-card");
+
+    addressCards.forEach((card)=>{
+
+        card.addEventListener("click", ()=>{
+
+            addressCards.forEach((item)=>{
+
+                item.classList.remove("active");
+
+            });
+
+            card.classList.add("active");
+
+        });
+
+    });
+
+}
+
+/* ================= START ========================= */
+
+window.addEventListener("DOMContentLoaded", ()=>{
+
+    loadOrderSummary();
+
+    initializeAddressOptions();
+
+});
+
+</script>
+</body>
+</html>
